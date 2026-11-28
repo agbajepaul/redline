@@ -1,7 +1,19 @@
 {
- "lastUpdated": "2026-11-27",
- "briefing": "2 new stories today. Top heat: “Matters.AI Lands India’s Largest Cybersecurity Pre-Series A Round to Fight AI Data Risks” (3/10, AV perception & AI).",
+ "lastUpdated": "2026-11-28",
+ "briefing": "2 new stories today. Top heat: “Hackers Now Target Mechanics, Repair Shops With Infected Vehicle Diagnostic Software - autoevolution” (3/10, Threat reports). Busiest topic: Threat reports (2).",
  "stories": [
+  {
+   "id": "e0f277525bc4",
+   "title": "Hackers Now Target Mechanics, Repair Shops With Infected Vehicle Diagnostic Software - autoevolution",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOM21MWFdyM1NWYlJfV1J2eHRwUlYyOEtkNnJ6ekxBU1psbWpUWExmRkl1dzhKZzNKbUUtbWFLX2tIQlV4YjJoeW0wcllEYzVXQVp4cmdkWERFbV9vaXlaX2JjZEg4NnlTTUZkTEwtOERGeHNZUEtBWnJ5b2J5b3QyYmlxdGhMRUs2STUyQXpBZXBOMm11UFVCOVhtSEYzV2JjWHg2N0VzWWNQRkFDX05sMnl4TlRac2RWeEFmUUN0QnQ5bWwxRW5tZ1pn?oc=5",
+   "source": "autoevolution",
+   "published": "2026-11-28",
+   "category": "Threat reports",
+   "heat": 3,
+   "summary": "Hackers Now Target Mechanics, Repair Shops With Infected Vehicle Diagnostic Software autoevolution",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
   {
    "id": "47ba8e3fb16d",
    "title": "Matters.AI Lands India’s Largest Cybersecurity Pre-Series A Round to Fight AI Data Risks",
@@ -23,6 +35,18 @@
    "category": "Threat reports",
    "heat": 3,
    "summary": "Auto-ISAC and BSI at escar Europe 2026 PressNetwork",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "c77f4774903e",
+   "title": "Fake Car Diagnostic Tools on GitHub Target Repair Shops with Malware - Hackread",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUk5uRDV3S21MbmxzY0FEaWRDVEltTnVEZzR5OGgxbkxhZkVoajFFRmJfNWRidG40ZUZnUUQyNXVpYUsyMV9xWVJFbUFtM2d4UHZ1cDB0NmlmNHlVMHF1RXVCOF9yTjlQWE9NLW44c3QwTHZVb09YSFdDUWFCa3M1QQ?oc=5",
+   "source": "Hackread",
+   "published": "2026-11-27",
+   "category": "Threat reports",
+   "heat": 3,
+   "summary": "Fake Car Diagnostic Tools on GitHub Target Repair Shops with Malware Hackread",
    "whyItMatters": "",
    "researchAngle": ""
   },
@@ -3757,6 +3781,8 @@
   "6bbcaae3a76b",
   "2dee1498350a",
   "47ba8e3fb16d",
-  "5804fb0bbf26"
+  "5804fb0bbf26",
+  "e0f277525bc4",
+  "c77f4774903e"
  ]
 }
