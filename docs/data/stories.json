@@ -1,6 +1,6 @@
 {
- "lastUpdated": "2026-11-28",
- "briefing": "2 new stories today. Top heat: “Hackers Now Target Mechanics, Repair Shops With Infected Vehicle Diagnostic Software - autoevolution” (3/10, Threat reports). Busiest topic: Threat reports (2).",
+ "lastUpdated": "2026-11-29",
+ "briefing": "1 new story today. Top heat: “Is your car getting smarter or just more complicated? - PCQuest” (3/10, Threat reports).",
  "stories": [
   {
    "id": "e0f277525bc4",
@@ -11,6 +11,18 @@
    "category": "Threat reports",
    "heat": 3,
    "summary": "Hackers Now Target Mechanics, Repair Shops With Infected Vehicle Diagnostic Software autoevolution",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "61cd048de4e4",
+   "title": "Is your car getting smarter or just more complicated? - PCQuest",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYVBjdVJMamlPalNzSlhVYWFDRjB5N3ZTaVdnaUVhRmctNTBnX3BXUVJxOGd2eVFHN2lFTzQ2dTQwd0VQOGg5TWFhZGhGbFE2YlNZVXhLenBkTzNhVlRNTS1pM3lxbWJHMlhQN1ZqOFRkQk9uangwWkltUTZKVndMcG1WNWJTejE0c1FKZV9vS1Q5OWJnNTNNUm54NUtUeXFCN1HSAacBQVVfeXFMTmVMVXRXSk1nemZxZFNyWWVjN2x2TnlLc2x0UUNWYlR3VkRKY01yMjZhbjZ0Q2k1TEpDNWozN2FoLTk0aGNlZzkwaG1henN1WTU5ZUxGZFlxdlVNV1JBYzlxdTFFZ240cm1xeWlHMzdBX3BtdENQLWNSMWo4cVJsSVQxd1RnOWdJbWF1WmozT0gxYzVURzJvV0lObTFBbmxIYzVaTXhvVGM?oc=5",
+   "source": "PCQuest",
+   "published": "2026-11-28",
+   "category": "Threat reports",
+   "heat": 3,
+   "summary": "Is your car getting smarter or just more complicated? PCQuest",
    "whyItMatters": "",
    "researchAngle": ""
   },
@@ -3783,6 +3795,7 @@
   "47ba8e3fb16d",
   "5804fb0bbf26",
   "e0f277525bc4",
-  "c77f4774903e"
+  "c77f4774903e",
+  "61cd048de4e4"
  ]
 }
