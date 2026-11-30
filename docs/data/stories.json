@@ -1,7 +1,55 @@
 {
- "lastUpdated": "2026-11-29",
- "briefing": "1 new story today. Top heat: “Is your car getting smarter or just more complicated? - PCQuest” (3/10, Threat reports).",
+ "lastUpdated": "2026-11-30",
+ "briefing": "4 new stories today. Top heat: “From Entry Point to Impact: A Survey of In-Vehicle Cybersecurity Threats, Mitigations, and Open Research Directions” (3/10, Telematics & privacy). Busiest topic: AV perception & AI (2).",
  "stories": [
+  {
+   "id": "6f44bd58059c",
+   "title": "From Entry Point to Impact: A Survey of In-Vehicle Cybersecurity Threats, Mitigations, and Open Research Directions",
+   "url": "https://arxiv.org/abs/2611.35033",
+   "source": "arXiv cs.CR",
+   "published": "2026-11-30",
+   "category": "Telematics & privacy",
+   "heat": 3,
+   "summary": "arXiv:2611.35033v1 Announce Type: new Abstract: The increasing complexity and connectivity of modern vehicles have significantly expanded the attack surface of in-vehicle systems. While in-vehicle networks and sensors enable advanced functionality and automation, their underlying designs were developed with limited cybersecurity considerations. As a result, once access to the vehicle is obtained, ",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "98afb05eaa39",
+   "title": "Context-Aware Trust Management for Autonomous Networks: A Modular Framework toward 6G",
+   "url": "https://arxiv.org/abs/2611.36221",
+   "source": "arXiv cs.CR",
+   "published": "2026-11-30",
+   "category": "AV perception & AI",
+   "heat": 3,
+   "summary": "arXiv:2611.36221v1 Announce Type: new Abstract: Networks are evolving toward autonomous operation: closed automation loops, increasing levels of autonomy, and, in the 6G era, AI-native network functions (NFs) that configure, heal, and optimize themselves with minimal human involvement. Static, identity-based security decisions are no longer sufficient: an autonomous network can only act as fast an",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "e4635e5b9855",
+   "title": "WeRide gains certification for autonomous vehicle software updates - Zag Daily",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNmd1dU9ieXNoQ3VqdUNTTE1NZFFuemx5MG9wYVlZTWd4QUpXLVlLWE1NOTNJcWpEZXRsdmd0M2V2Rmx6TEhUSTQ4d04tNVg3b0x3Q0V1V01NVEhwZVlQU1lCZk1sX0taeG5vMTl4akxyVDFvaVhFMVdvMm1XbHByTXZJX2gzbVB4YVFqTXVYem9ZXzdTbzhkWEJRMkhVcWs?oc=5",
+   "source": "Zag Daily",
+   "published": "2026-11-30",
+   "category": "AV perception & AI",
+   "heat": 3,
+   "summary": "WeRide gains certification for autonomous vehicle software updates Zag Daily",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "280732d11759",
+   "title": "Fake vehicle diagnostic software targets repair shops in malware campaign - Truck News",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUmVmZXJyWnE2SmhZUlNMTy11SUk3VjViNmdtdE9NanNrZHM2ZkM0RktmMlRNS0t4eXFvSVpuUTQzYkx1UldmVWNTUU5kTDVfYUVhak9CYy14UmE5UXlvYlEzZTR1a0JvNm93dU5zc2kyUEJ1TnlaUnctaHMySjJkdHI5WTlud19vdTM2Um1ESHhmQl94M1FiRmZtTW1iWGRSdmdzUWhtZDVidjhNel8yanpoT2FuaE1EdlFTRg?oc=5",
+   "source": "Truck News",
+   "published": "2026-11-30",
+   "category": "Threat reports",
+   "heat": 3,
+   "summary": "Fake vehicle diagnostic software targets repair shops in malware campaign Truck News",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
   {
    "id": "e0f277525bc4",
    "title": "Hackers Now Target Mechanics, Repair Shops With Infected Vehicle Diagnostic Software - autoevolution",
@@ -3796,6 +3844,10 @@
   "5804fb0bbf26",
   "e0f277525bc4",
   "c77f4774903e",
-  "61cd048de4e4"
+  "61cd048de4e4",
+  "6f44bd58059c",
+  "98afb05eaa39",
+  "e4635e5b9855",
+  "280732d11759"
  ]
 }
