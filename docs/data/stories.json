@@ -1,7 +1,115 @@
 {
- "lastUpdated": "2026-11-30",
- "briefing": "4 new stories today. Top heat: “From Entry Point to Impact: A Survey of In-Vehicle Cybersecurity Threats, Mitigations, and Open Research Directions” (3/10, Telematics & privacy). Busiest topic: AV perception & AI (2).",
+ "lastUpdated": "2026-12-02",
+ "briefing": "9 new stories today. Top heat: “Opinion: How prepared is EV charging infrastructure for rising cyber threats? - Fleet News” (4/10, EV charging). Busiest topic: AV perception & AI (4).",
  "stories": [
+  {
+   "id": "7521ea4c370c",
+   "title": "Heracles: An AI-Enabled Hybrid Cyber Range for OT Security",
+   "url": "https://arxiv.org/abs/2612.01987",
+   "source": "arXiv cs.CR",
+   "published": "2026-12-02",
+   "category": "AV perception & AI",
+   "heat": 3,
+   "summary": "arXiv:2612.01987v1 Announce Type: new Abstract: An autonomous defender can isolate a device on an industrial network while the physical process continues to operate at an unintended setpoint. Testing such interventions on an operating plant can disrupt production. Engineers therefore need a controlled environment where they can observe what prompted a defender to act, which communications its acti",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "eb237e9be293",
+   "title": "Measuring the Belief-Claim Gap: Disentangling Autonomous-Agent Beliefs from Security Certification",
+   "url": "https://arxiv.org/abs/2612.02340",
+   "source": "arXiv cs.CR",
+   "published": "2026-12-02",
+   "category": "AV perception & AI",
+   "heat": 3,
+   "summary": "arXiv:2612.02340v1 Announce Type: new Abstract: Autonomous-agent security certifications increasingly inform deployment decisions. However, deployed agents publish a security charter and act on beliefs no certification mechanism tests, spanning administrator authority, tool-output trust, and observation status. Consequently, the distance between claim and behavior, the Belief-Claim Gap, lacks an i",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "82a86d4c1eef",
+   "title": "StealthDrift: Stealthy Physical Mislocation Attack against Vision-based Autonomous Driving Systems",
+   "url": "https://arxiv.org/abs/2612.00358",
+   "source": "arXiv cs.CR",
+   "published": "2026-12-02",
+   "category": "AV perception & AI",
+   "heat": 3,
+   "summary": "arXiv:2612.00358v1 Announce Type: cross Abstract: Spatiotemporal consistency defenses aim to detect physical adversarial attacks on vision-based autonomous driving systems using reconstructed object components, triangulated scene geometry, or ego-vehicle kinematics. These defenses report high detection rates, but each calibrates its alarm threshold on benign driving data, implicitly assuming that ",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "15714904dd42",
+   "title": "Top 10 Best Automotive Cybersecurity Companies in 2026 [Ranked & Scored] - CyberSecurityNews",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PTnB3SGZRaVlJOGItYlFTcFZVTTFkeENrZUxERVNvWkc1OWtBOGEyd2Y3eFhTWUpxX09ZTDJVWDV1NkJIZm5xYzYwOU81R1BvVU9raV9QWDZyWVVUVmhWMXpMVWpCdVFvOThGN9IBckFVX3lxTE9vcUlpVDdHZHZvaTR1QXF2cnJXenJSaVdTQ3VZUUtrSzhiR3p5Z2MtV0lSQjdwME5lenVTc3hkRnFNMkZYSUs1d3VlNWp1UWhUZjNLQmhxcXZja2dFUzVxdC1KbXROQV8zTHk2dDkyZ3JWUQ?oc=5",
+   "source": "CyberSecurityNews",
+   "published": "2026-12-02",
+   "category": "Threat reports",
+   "heat": 3,
+   "summary": "Top 10 Best Automotive Cybersecurity Companies in 2026 [Ranked & Scored] CyberSecurityNews",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "6fafc94fb1ea",
+   "title": "Could hackers take control of your car? - Yahoo News New Zealand",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBHMDU4N3Z4SW5rNl9OdmJnUlR3cmlrYnA5TzhrbllkVTZQdTdSZ1hXbjYyQ0R0U1VPdTNlc3pfRjE2eWJUWnhfbW5uVEk5cDN3ejFzR2E3THVBeVI1ZnVQdTk1T2hiREtlaHJ5YXF4OE5aLW5k?oc=5",
+   "source": "Yahoo News New Zealand",
+   "published": "2026-12-02",
+   "category": "Threat reports",
+   "heat": 3,
+   "summary": "Could hackers take control of your car? Yahoo News New Zealand",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "85180d372592",
+   "title": "Opinion: How prepared is EV charging infrastructure for rising cyber threats? - Fleet News",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdmpVbk1qbkpiUWpuUzhNbllxaFh0VkVreXNXb05vQS00Mk1IRVpWWWwzUUhnR0lrNmVKM05zaDIyV0FSSDlPUGJURlBQVXV6cW5mS0dqNGNfSm9uSGFlNVZxSkNObHVHTE9wUnFKeDJrTXhUcXZTenQwN0ktNDhWRHlOOTFQUUVYSVY1M1lzZ002ekhQQ2g3a2ZGMS10QWFuaTRscUJmNV9vaWxH?oc=5",
+   "source": "Fleet News",
+   "published": "2026-12-01",
+   "category": "EV charging",
+   "heat": 4,
+   "summary": "Opinion: How prepared is EV charging infrastructure for rising cyber threats? Fleet News",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "2f2c25cf8928",
+   "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
+   "url": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
+   "source": "The Hacker News",
+   "published": "2026-12-01",
+   "category": "AV perception & AI",
+   "heat": 3,
+   "summary": "ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is sent to attack. In controlled lab tests published late last week, two security teams separately got it to run code they planted on the systems it was told to scan. In the tested setup, that code ran as root inside",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "7a03550602d1",
+   "title": "Scientists Just Found 413 New Ways Hackers Could Break Into Your Car - Popular Mechanics",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRFk0RnUzT09jVDRLRTRRYzF3LUhXMEFyVFRkaWNIY05MbTNjUHhYRDB3WWkwNFVpSU81ZHhnVWtMc1NYM084U09fMWRxQVR5QkdWT3ZJS1BrNEFTYzJRNEZBd3Z3MEtJUWFKS2JoSTlMZjM0RHlCdjdDUktlMWdwdmpPSFNmNW5iMXAtZmpUV2VOWnZseTg2NA?oc=5",
+   "source": "Popular Mechanics",
+   "published": "2026-12-01",
+   "category": "Threat reports",
+   "heat": 3,
+   "summary": "Scientists Just Found 413 New Ways Hackers Could Break Into Your Car Popular Mechanics",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "bbf0d49825d5",
+   "title": "Waymo is coming for your city. These documents show how cops and firefighters will bear the burden - Fast Company",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeXdVX1BJckFTb1VxV18xZlpWdzQyTm1yOEFTVFg1V3Axbl9JZzd5QXJGUjhmMktnU08tS1JOUkZwWG9Eb1luRks4RHVmNWZKMTNscUFSXzBSVXJMeUJiR1ZRdm5WNlk4WnRQZlhib2Z4VFc4OFEtOHBUZ081NXJzb1JQelBzU0JRY0xWcE1DNF9jdFVOcnJVTlVZSVhjU1FGRXZBMHRUQWVXNy1BV0JpaF9iNVd2aE1TNWIyYk1oQkZfZw?oc=5",
+   "source": "Fast Company",
+   "published": "2026-12-01",
+   "category": "Threat reports",
+   "heat": 3,
+   "summary": "Waymo is coming for your city. These documents show how cops and firefighters will bear the burden Fast Company",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
   {
    "id": "6f44bd58059c",
    "title": "From Entry Point to Impact: A Survey of In-Vehicle Cybersecurity Threats, Mitigations, and Open Research Directions",
@@ -3848,6 +3956,15 @@
   "6f44bd58059c",
   "98afb05eaa39",
   "e4635e5b9855",
-  "280732d11759"
+  "280732d11759",
+  "2f2c25cf8928",
+  "7521ea4c370c",
+  "eb237e9be293",
+  "82a86d4c1eef",
+  "15714904dd42",
+  "6fafc94fb1ea",
+  "7a03550602d1",
+  "bbf0d49825d5",
+  "85180d372592"
  ]
 }
