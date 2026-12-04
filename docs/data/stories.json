@@ -1,7 +1,43 @@
 {
- "lastUpdated": "2026-12-03",
- "briefing": "13 new stories today. Top heat: “Osaic Wealth data breach impacts personal info of 3.3 million people” (3/10, Supply chain & dealers). Busiest topic: Threat reports (7).",
+ "lastUpdated": "2026-12-04",
+ "briefing": "6 new stories today. Top heat: “Prompt Injection as a Systemic Vulnerability in LLM-Based Tools: Threat Models, Empirical Analysis, and Mitigation Strategies” (3/10, AV perception & AI). Busiest topic: AV perception & AI (3).",
  "stories": [
+  {
+   "id": "336cd7b75b8b",
+   "title": "Prompt Injection as a Systemic Vulnerability in LLM-Based Tools: Threat Models, Empirical Analysis, and Mitigation Strategies",
+   "url": "https://arxiv.org/abs/2612.04847",
+   "source": "arXiv cs.CR",
+   "published": "2026-12-04",
+   "category": "AV perception & AI",
+   "heat": 3,
+   "summary": "arXiv:2612.04847v1 Announce Type: new Abstract: Large language models (LLMs) deployed as autonomous agents with tool access, retrieval pipelines, and persistent memory expose an expanded attack surface. We formalize prompt injection as a control-boundary violation arising from the conflation of trusted instructions and untrusted data within LLM context windows. We introduce a threat model spanning",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "ac63cd786c00",
+   "title": "PvP: Intent-Conditioned Anomaly Detection Against Tool Poisoning Attacks in Agentic AI",
+   "url": "https://arxiv.org/abs/2612.05593",
+   "source": "arXiv cs.CR",
+   "published": "2026-12-04",
+   "category": "AV perception & AI",
+   "heat": 3,
+   "summary": "arXiv:2612.05593v1 Announce Type: new Abstract: Agentic Artificial Intelligence (AI) has shifted from text generators to autonomous systems that can run unsupervised; calling external tools to retrieve information and executing tasks to achieve user-defined goals. While bringing unprecedented automation, they also introduce new security risks. Current defence approaches are insufficient against to",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "06842d4f0867",
+   "title": "Causally aware reinforcement learning agents for autonomous cyber defence",
+   "url": "https://arxiv.org/abs/2612.04458",
+   "source": "arXiv cs.CR",
+   "published": "2026-12-04",
+   "category": "AV perception & AI",
+   "heat": 3,
+   "summary": "arXiv:2612.04458v1 Announce Type: cross Abstract: Artificial Intelligence (AI) is seen as a disruptive solution to the ever increasing security threats on network infrastructures. To automate the process of defending networked environments from such threats, approaches such as Reinforcement Learning (RL) have been used to train agents in cyber adversarial games. One primary challenge is how contex",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
   {
    "id": "b504084c2aeb",
    "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
@@ -71,6 +107,42 @@
    "category": "Threat reports",
    "heat": 3,
    "summary": "Could hackers hijack your car? Experts warn of growing cybersecurity risks for motorists Female First",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "1374596379e2",
+   "title": "🚗 Global Connected Vehicle Regulatory Compliance - openPR.com",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNS1JCLXd1VktuTjdLUlRBY0FwNmFzUlZuUjlQUDQxMVYwbWNXbVNaWDFWLXJWQ211eU5FUjNKUEVWSjNaSTZjbmZRLXB6TTFERHB4c2JnZV9pYmxmS21lSFN2V1FNblNSZTBzMFpzVVBIcHR2TENaSjl0cUFrdEljN096ZWJCdm9zb2c?oc=5",
+   "source": "openPR.com",
+   "published": "2026-12-03",
+   "category": "Policy & regulation",
+   "heat": 3,
+   "summary": "🚗 Global Connected Vehicle Regulatory Compliance openPR.com",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "88dac8fe384b",
+   "title": "About 660,000 vehicles were stolen in the US last year, and the Hyundai Elantra topped the list, but insu - The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxPU3FmOUZFT0RBeXpNdE5VdUpjUGpBNHFKUFJPWUJxeHVHRmUxTnZ3VVAtN1RFa0tjQVRKLUdMdEdRSWxfbDVNcWp6MmRic0xhWEdGMGJKNlN3QU05cmNXLVd5SHYyVExzU2ZHNlVHaDBITU81ZzJTRnNfWmxtdHhQUm4tTVhLd1dEaDdtcXl6OWRHNDZ1Q1FlMEZGMFp2ZFZqeEY2RzFueUx4bzZvaFRMQmFCNFhId0Z1amt0XzZZSkJBMXU1a0dsbmZGMHMtRmRKZll3Vk0yZndfSHJJWTd2bzF5cFZXdkRTSEljcktqSXF2amVTQ052UlNtbkdPVjNGNVUxd184dlhJSmg0TWNZTFJHVjlxQ2k5Njh4RXl1dy0zblloZ1dWck9HVThTUnJFRjQ1WGhTYzNuM2FyYnk3T21HYmo3RGQ0eEJIZTVIdVBiZU5EWi1GdGJvMk9tVDVzZGFVcTB3czhybmxFRjZtbUtrLTE3QXh1T0l4TFZR0gGDA0FVX3lxTE9KNDRIUXhPSWRMRzZUbW8xdTF4cU55VThOYlJLM0FqaU5FVlRoUFZRYjR5bG93bE5jWThrSDVQWWlESlJCMDk2OUlmWVJKRWtQVS1WbndDYUhTR01rb2tORUZSWENPUnE4bnZjOWlpX2phSnUzNjFfR2l1dVJ3VGMzMXNSM0dDTmE0S09MUGJ4UmM0eGFCd3VnUWVtQkNLOFBaSU5UX3ZBbUw0eV9SQ2IyZ3lVRHNNejdEajVvcFFlUjc2ODFoRVgzek5GbUhVSEJFQTBzWHNfelg0bjdGbkI3dkRXa0gyQzU0aWZzWlU2RGxKWWNVdlFiWUgyUWdTd0gyOVVMa2FXamU2M3BqZjR6cnhMX0tpY2VKcVU5eXMyQkVYSDZJMmt5TVE2WnNmOGYwYmdLcXY2M3IxSHUxMWk3S1RUV1RnWndvRnFINnR6VGNBQXhHWnA3X0pNVWJCcG5panZhenllZzhDWDY0OHYxcy1Kb0lzMmRTVVdNRTRFeDFnWQ?oc=5",
+   "source": "The Times of India",
+   "published": "2026-12-03",
+   "category": "Threat reports",
+   "heat": 3,
+   "summary": "About 660,000 vehicles were stolen in the US last year, and the Hyundai Elantra topped the list, but insu The Times of India",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "20cf9df8cd77",
+   "title": "Why connected cars are becoming vulnerable to hackers - t2ONLINE",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOenJrSkUxcXV2azAwQnBRWHZjZUgycDNVUUhmYzEtclpNV1hSczlIZUY5NmpCNG5aUmxRUTV3dEl0YXVJeFZQWXEwYzlSSHl2VVRJNHdfMWR5T3VtRkxvNENnOVMxSU03ZVpTRzV1WmdEb1VwVWEyaUtUVGRrTVJWUHlqX0daclJFS2UtdExDeDR4aWxTcVdzZER2VkE?oc=5",
+   "source": "t2ONLINE",
+   "published": "2026-12-03",
+   "category": "Threat reports",
+   "heat": 3,
+   "summary": "Why connected cars are becoming vulnerable to hackers t2ONLINE",
    "whyItMatters": "",
    "researchAngle": ""
   },
@@ -4134,6 +4206,12 @@
   "2043f7e1b18b",
   "c9c244c9e8ba",
   "47f7dd1b73c7",
-  "13554a3836eb"
+  "13554a3836eb",
+  "336cd7b75b8b",
+  "ac63cd786c00",
+  "06842d4f0867",
+  "1374596379e2",
+  "88dac8fe384b",
+  "20cf9df8cd77"
  ]
 }
