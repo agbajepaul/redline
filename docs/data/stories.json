@@ -1,7 +1,19 @@
 {
- "lastUpdated": "2026-12-04",
- "briefing": "6 new stories today. Top heat: “Prompt Injection as a Systemic Vulnerability in LLM-Based Tools: Threat Models, Empirical Analysis, and Mitigation Strategies” (3/10, AV perception & AI). Busiest topic: AV perception & AI (3).",
+ "lastUpdated": "2026-12-05",
+ "briefing": "2 new stories today. Top heat: “FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure” (3/10, AV perception & AI).",
  "stories": [
+  {
+   "id": "adfec11ac3ac",
+   "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+   "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+   "source": "The Hacker News",
+   "published": "2026-12-05",
+   "category": "AV perception & AI",
+   "heat": 3,
+   "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least October. The tools automate intrusion steps from reconnaissance to data theft, but human attackers still direct them.",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
   {
    "id": "336cd7b75b8b",
    "title": "Prompt Injection as a Systemic Vulnerability in LLM-Based Tools: Threat Models, Empirical Analysis, and Mitigation Strategies",
@@ -35,6 +47,18 @@
    "category": "AV perception & AI",
    "heat": 3,
    "summary": "arXiv:2612.04458v1 Announce Type: cross Abstract: Artificial Intelligence (AI) is seen as a disruptive solution to the ever increasing security threats on network infrastructures. To automate the process of defending networked environments from such threats, approaches such as Reinforcement Learning (RL) have been used to train agents in cyber adversarial games. One primary challenge is how contex",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "ca91d0633a0b",
+   "title": "Federal officer hit by vehicle, sparking police chase through D.C. streets - The Washington Post",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVnlkQzhkdHJlckJzSzBwbVo0clc2MzhWaGtKWHdvVGxKZkxsR0d1ei1ma3N2OVdCWUdwcmhheFM5ejhlcmZCWXpjS1JyXzRuWWNqMmJyMjJEeWlBNGV0WHBIankzeGNyZHBXWVloTVB6MEpGMVdWMVBKM19TLV9ZVXJIaTYydXlHT1RSVGhCQmJWa0RlTjVCY3J1QmxxekN6TUl3X1J5VHBxWjBYX08zUEFwZldua2licV91cUZ0OFZ4cjQ?oc=5",
+   "source": "The Washington Post",
+   "published": "2026-12-04",
+   "category": "Threat reports",
+   "heat": 3,
+   "summary": "Federal officer hit by vehicle, sparking police chase through D.C. streets The Washington Post",
    "whyItMatters": "",
    "researchAngle": ""
   },
@@ -4212,6 +4236,8 @@
   "06842d4f0867",
   "1374596379e2",
   "88dac8fe384b",
-  "20cf9df8cd77"
+  "20cf9df8cd77",
+  "adfec11ac3ac",
+  "ca91d0633a0b"
  ]
 }
