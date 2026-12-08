@@ -1,7 +1,67 @@
 {
- "lastUpdated": "2026-12-06",
- "briefing": "No new stories today. Below are the latest from previous days.",
+ "lastUpdated": "2026-12-08",
+ "briefing": "5 new stories today. Top heat: “SoK: Security Benchmarking for Autonomous AI Agents” (3/10, AV perception & AI). Busiest topic: Threat reports (3).",
  "stories": [
+  {
+   "id": "8446521fe21b",
+   "title": "SoK: Security Benchmarking for Autonomous AI Agents",
+   "url": "https://arxiv.org/abs/2612.06948",
+   "source": "arXiv cs.CR",
+   "published": "2026-12-07",
+   "category": "AV perception & AI",
+   "heat": 3,
+   "summary": "arXiv:2612.06948v1 Announce Type: new Abstract: Large Language Model (LLM)-based agents are rapidly evolving from stateless text generators into tool-integrated, stateful, and multi-agent systems operating over live digital infrastructure. While prior work catalogs agentic threat models and vulnerabilities, security benchmarking remains fragmented across inconsistent threat assumptions, emulated v",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "8a76fd2009ce",
+   "title": "“Security is only as strong as the weakest link in the ecosystem”: ARAI - ET Auto",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRW1KX1o2SVY1QmhhSVV1ZzNtV181ME5mTDVQZmkzTTBPNmZ0VWZaUVZvNjd5U0RWd29qX3lGTFlwbGpqcW9iVlJGNHBHZTBhUXgyM1F6SUl4X2Nva0ZQQXVHUzdFUlZkZTV6RGtuQmVUOVQxaFRZX3hQYnM3V01abllybVBNWnE5T0p2d2NnVFlhenBHeW1ZRThSdlVreHFUTkthRFZHcGlkT2xMc1JsSWw3T1NjdXVURTlzT2xnY19JREduN1BZRVU3MFZjRG5zZTlTQnpTVm_SAd4BQVVfeXFMTWh6bnJmTHd2OFlaSmlVTURMeURrc3hVanZmQWVyVm4xU0pQLXhoUERXajNuVHEwcWZGT0p1aUN3NDUwRmMxam1JdXRvQnhpVW1KQjVUMHBPQ0FKX3hGc3JLcWxESmNGZ01JdkswWDZGNkh0Z3QtMWVGelhrQlQ5aDNYWkdXNENaSkpXbGw2dFZpLWJLczFsd2N4RHRjNEtIbkpVRVp6RkV2VDB2N2RXMlR3bEhGcF9acWFSVFdkejU0c3RaUThQVlZfMjhEc09oQjFuTFhWS2w3c19aeTNB?oc=5",
+   "source": "ET Auto",
+   "published": "2026-12-07",
+   "category": "Threat reports",
+   "heat": 3,
+   "summary": "“Security is only as strong as the weakest link in the ecosystem”: ARAI ET Auto",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "92bb52e8b9a0",
+   "title": "Panasonic Automotive Systems obtains third-party certification for ISO/SAE 21434, an international automotive cybersecurity standard | Awards/Recognition | Company | Press Releases - Panasonic Newsroom Global",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE92Ti1fYWREck5QRHpqLUN4RG83VG9Nek9rQVVkTHpHZkVZUU53MUtiUElQVnlhX3dHT1FMSXpFX1RsZGhCaGVCeDZEUVBaWkRzaml4eW41T1dkM2lxRHNn?oc=5",
+   "source": "Panasonic Newsroom Global",
+   "published": "2026-12-07",
+   "category": "Threat reports",
+   "heat": 3,
+   "summary": "Panasonic Automotive Systems obtains third-party certification for ISO/SAE 21434, an international automotive cybersecurity standard | Awards/Recognition | Company | Press Releases Panasonic Newsroom Global",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "c7799231a136",
+   "title": "Connected Cars Are Expanding the Automotive Attack Surface - BankInfoSecurity",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQXgwSlFpbUJSTGZKcWxwSzBIUHlWVXFpUHdXdzJJNmF6OV9fRURSZWZFWXNjT2M2RVFoUjA0Ynk2V1FONGV1aXpmVVhIV3lYZVM1ZGdnd2ViMTRfSk1aa1Z2VGgzZ2wwOWh1TUYzWGxzTHN5Wm9fYVdpTzlRNFNhRVNWalE5UFNMQlJ5cFhKVXpfQnRLbEFGTl90Yw?oc=5",
+   "source": "BankInfoSecurity",
+   "published": "2026-12-07",
+   "category": "Threat reports",
+   "heat": 3,
+   "summary": "Connected Cars Are Expanding the Automotive Attack Surface BankInfoSecurity",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "9885210fe0aa",
+   "title": "South Korea's Self-Driving Shuttle Completes 4km Hands-Free Run at K-City Test Bed - BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9EV2ZEMDFPN0wyYVRkZXhLb1RsUDJidGl4c21xRkNEVTdhTk9BQ2l2NnozMmdrOXFwN0hWR3hGV0J4VTk1VzFnbFdVcjZReFpERmVwbmtXcWlkWUh4ZkpOZV9SVnluZGRIRVBFZFVVRE51eU1sVGc?oc=5",
+   "source": "BigGo Finance",
+   "published": "2026-12-07",
+   "category": "AV perception & AI",
+   "heat": 3,
+   "summary": "South Korea's Self-Driving Shuttle Completes 4km Hands-Free Run at K-City Test Bed BigGo Finance",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
   {
    "id": "adfec11ac3ac",
    "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
@@ -4238,6 +4298,11 @@
   "88dac8fe384b",
   "20cf9df8cd77",
   "adfec11ac3ac",
-  "ca91d0633a0b"
+  "ca91d0633a0b",
+  "8446521fe21b",
+  "8a76fd2009ce",
+  "92bb52e8b9a0",
+  "c7799231a136",
+  "9885210fe0aa"
  ]
 }
