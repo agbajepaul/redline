@@ -1,7 +1,67 @@
 {
  "lastUpdated": "2026-12-08",
- "briefing": "5 new stories today. Top heat: “SoK: Security Benchmarking for Autonomous AI Agents” (3/10, AV perception & AI). Busiest topic: Threat reports (3).",
+ "briefing": "6 new stories today. Top heat: “South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack” (3/10, Threat reports). Busiest topic: AV perception & AI (3).",
  "stories": [
+  {
+   "id": "723b6ba42dcb",
+   "title": "South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack",
+   "url": "https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/",
+   "source": "SecurityWeek",
+   "published": "2026-12-08",
+   "category": "Threat reports",
+   "heat": 3,
+   "summary": "LG Energy Solution, which supplies major automakers such as Tesla and General Motors, said in proactively took systems offline after detecting an “external cyberattack”. The post South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack appeared first on SecurityWeek .",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "96005a4e359c",
+   "title": "Farm equipment giant AGCO reports business and manufacturing disruption after cyberattack",
+   "url": "https://therecord.media/agco-agriculture-company-ptx-hacked",
+   "source": "The Record",
+   "published": "2026-12-08",
+   "category": "AV perception & AI",
+   "heat": 3,
+   "summary": "Georgia-based AGCO reported to the SEC that a cyberattack has shut down PTx — its flagship smart farming and autonomous system — since November.",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "86605ee37f4a",
+   "title": "Hijacking Output Channels of Tool-Using LLM Agents for Privacy Exfiltration",
+   "url": "https://arxiv.org/abs/2612.08973",
+   "source": "arXiv cs.CR",
+   "published": "2026-12-08",
+   "category": "AV perception & AI",
+   "heat": 3,
+   "summary": "arXiv:2612.08973v1 Announce Type: new Abstract: Tool-using LLM agents increasingly serve as personal assistants, handling user tasks with third-party services while processing sensitive user data. We identify a previously overlooked vulnerability in the output channel of these agents: their privacy behavior depends critically on whether they respond through the user-facing channel or the tool-faci",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "3b75c979044a",
+   "title": "Towards Zero-Trust Security in the Network Slicing for 6G Autonomous Vehicular Systems",
+   "url": "https://arxiv.org/abs/2612.09923",
+   "source": "arXiv cs.CR",
+   "published": "2026-12-08",
+   "category": "Cellular & radio",
+   "heat": 3,
+   "summary": "arXiv:2612.09923v1 Announce Type: new Abstract: The 6G networks will enable fully autonomous vehicles (AVs) by providing hyperconnectivity. ultra-low-latency communication, and massive data processing, allowing for enhanced sensor fusion, real-time V2X (vehicle-to-everything) communication, and improved safety and efficiency. This work introduces a novel zero-trust framework that aims to safeguard",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "aa630ba2d9b3",
+   "title": "Replay Resilience in Vehicle Networks - Freshness and Recovery Across ECU Resets and Software Updates",
+   "url": "https://arxiv.org/abs/2612.10023",
+   "source": "arXiv cs.CR",
+   "published": "2026-12-08",
+   "category": "In-vehicle networks",
+   "heat": 3,
+   "summary": "arXiv:2612.10023v1 Announce Type: new Abstract: Replay protection depends on trustworthy receiver context that can be disturbed by resets, software updates, gateway changes, and key rotation. This article proposes Replay Resilience across Transitions (RRT), an evaluation framework for Classical CAN and CAN FD systems. Its central proposal is to compose lifecycle transitions with message-level deci",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
   {
    "id": "8446521fe21b",
    "title": "SoK: Security Benchmarking for Autonomous AI Agents",
@@ -59,6 +119,18 @@
    "category": "AV perception & AI",
    "heat": 3,
    "summary": "South Korea's Self-Driving Shuttle Completes 4km Hands-Free Run at K-City Test Bed BigGo Finance",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "d331de41358c",
+   "title": "With the Turn Signal On, It Passes Through the Hi-pass Lane... A Ride in an Autonomous Solati at K-City [Field Report] - 파이낸셜뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBaNHowaDlqTFliZDVGdnJpN1hOQnNBQlMtOU9JckhOcVY5bVFOaHdhdXlrWW4xazV1OUtpVE5OY2hLRjNURUM1em5PNTZmYzZibGQzSWhhM2c?oc=5",
+   "source": "파이낸셜뉴스",
+   "published": "2026-12-07",
+   "category": "AV perception & AI",
+   "heat": 3,
+   "summary": "With the Turn Signal On, It Passes Through the Hi-pass Lane... A Ride in an Autonomous Solati at K-City [Field Report] 파이낸셜뉴스",
    "whyItMatters": "",
    "researchAngle": ""
   },
@@ -4303,6 +4375,12 @@
   "8a76fd2009ce",
   "92bb52e8b9a0",
   "c7799231a136",
-  "9885210fe0aa"
+  "9885210fe0aa",
+  "723b6ba42dcb",
+  "96005a4e359c",
+  "86605ee37f4a",
+  "3b75c979044a",
+  "aa630ba2d9b3",
+  "d331de41358c"
  ]
 }
