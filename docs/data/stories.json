@@ -1,7 +1,55 @@
 {
- "lastUpdated": "2026-12-08",
- "briefing": "6 new stories today. Top heat: “South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack” (3/10, Threat reports). Busiest topic: AV perception & AI (3).",
+ "lastUpdated": "2026-12-10",
+ "briefing": "4 new stories today. Top heat: “Securing the Lifeline: Enforcing Read and Write Access Control in Vehicular Safety Services” (3/10, Threat reports). Busiest topic: Threat reports (4).",
  "stories": [
+  {
+   "id": "b190fcc59166",
+   "title": "Securing the Lifeline: Enforcing Read and Write Access Control in Vehicular Safety Services",
+   "url": "https://arxiv.org/abs/2612.13218",
+   "source": "arXiv cs.CR",
+   "published": "2026-12-09",
+   "category": "Threat reports",
+   "heat": 3,
+   "summary": "arXiv:2612.13218v1 Announce Type: new Abstract: Vehicular safety services increasingly rely on timely dissemination of safety messages among vehicles and roadside infrastructures to prevent accidents and enhance road safety. However, existing security solutions mainly emphasize on authentication and integrity, while offering limited support for fine-grained access control over who is authorized to",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "684e76281838",
+   "title": "Georgia Tech researchers develop new technology to protect vehicles from hackers - 95.5 WSB",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPLUlKb3JsSW1RdTkyZzFiYUNyWUV1RGNsYnNwWndrM2huM2xBQUZYckZKTldKQTBpY1ZpRXZ0czViaE9oSjNvVWxZNTl4VHYwUlNfVmc0NjlvUDZ2OWV5cjVac1kwT3FxTG9RNXBkc2twbGRtT2cxRWVKbnNfMmRXV0NaaDNBVm44a2lONVRxeXg4UEluc0dWdG1DTUFjcDdYYWQyVV9rWEdEdEJxU1hJcTdQNk52SlRkTTlzTE1CY1FjdHBxOWMxM3ozRWpmcXRkVmfSAeYBQVVfeXFMUEFUVmlZNzhQX0o1c3d3dXFwYkxISnN6cWFMVjY3YWlPNG1Ick1aYjl0UGI0dkJGS0R5cldYZ1haOXA0eXlUWmVIc0tZb2ZkZDhGMWpIZlRJMU5McjYwUUNCV2VTODdfWDlsSlN6eEJhOTlIZ3dPSEpMOFZaNjdVSHRldi00MTNWZ1JlYkEzcncwdXRtcnlTMkZhTFhuMlZNMGpRUXp2Q0l5Y0tVVHFuLWxlZ3ktMXJWMWFHTWRxaFI4TTF5WEhYVWFmWVJDS0FUMDJpRHl0UzRLbjB3akEySFZtQWNPVEE?oc=5",
+   "source": "95.5 WSB",
+   "published": "2026-12-09",
+   "category": "Threat reports",
+   "heat": 3,
+   "summary": "Georgia Tech researchers develop new technology to protect vehicles from hackers 95.5 WSB",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "62f9cce7122b",
+   "title": "Cybersecurity Dialogue: Engineering Security into Connected Vehicles - Autocar Professional",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOU3R6bTlha2tLYTl2Z2RKMjMwSkFjd3JkR1lXUktXOEFnZWoyTjNFUDVZMUNHLWtxRUdVSFhqQzl4YzdzUzhGSHVTc0l0R2MzdUtOemliVEg1NGhYY255VENjQnpQTVFoWEpMbFpiQkl2cWoxdGNLWmtSTzBJZTE5eld1dkpDb0VnS2NHNVpVZHBvMkU5RWlDOVRSdk85Um9DV1loVDR2SmxHUdIBsgFBVV95cUxQUE1QOUtBUjkyTVVFcEtBaG1sQUJVY1FRQlplTUlLOEZMU19COFBoTWM3QU5lektzV3p5S3FZTHhfemhVeWtqZkJHWWMwVFVvUGpXcnU0QmtwMW41eHJnQThfYnZJem9mcHhCQUIyQ09ndFp1WlNaSnBVR2ZIYkV0cFhaUTBENVBxUHI1czExLTAwY0FaMnc4Tm1MZ3k2ZjdOVzFJbnJWQVZDR2RDR01zY2lR?oc=5",
+   "source": "Autocar Professional",
+   "published": "2026-12-09",
+   "category": "Threat reports",
+   "heat": 3,
+   "summary": "Cybersecurity Dialogue: Engineering Security into Connected Vehicles Autocar Professional",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "3c02bc78529d",
+   "title": "Automotive Cybersecurity Market To Reach USD 3.14 Billion By 2033, Growing At 14.4% CAGR Coherent Market Insights - MENAFN.com",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObS1Vamw3X3dIdmU2NEtTZUpCeUpLQi15YUI1U1lOT2RrVFNfU3BTSml4Y1NVQUtzajAxekNTU2FRcE1jYVAtV280aEpSYzAzbTNPUXFmNHBrckVZdXRZc3N1NV9qeU5SZVNVd0NHQ1h1S3RVRm9HSnZHVS12a2FKaE5IQnFpTWZDVFRHeC1wbUF4aElfdUhHRkFadWw0T1FDQmFnRTdBNFBfaU9SR1pPTGZZRmZJUWNJSVdWaUliYWYxT3RtNlRLUTA3QWdWT3FhbURtazJR?oc=5",
+   "source": "MENAFN.com",
+   "published": "2026-12-09",
+   "category": "Threat reports",
+   "heat": 3,
+   "summary": "Automotive Cybersecurity Market To Reach USD 3.14 Billion By 2033, Growing At 14.4% CAGR Coherent Market Insights MENAFN.com",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
   {
    "id": "723b6ba42dcb",
    "title": "South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack",
@@ -4381,6 +4429,10 @@
   "86605ee37f4a",
   "3b75c979044a",
   "aa630ba2d9b3",
-  "d331de41358c"
+  "d331de41358c",
+  "b190fcc59166",
+  "684e76281838",
+  "62f9cce7122b",
+  "3c02bc78529d"
  ]
 }
