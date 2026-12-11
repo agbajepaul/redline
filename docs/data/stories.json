@@ -1,7 +1,79 @@
 {
- "lastUpdated": "2026-12-10",
- "briefing": "4 new stories today. Top heat: “Securing the Lifeline: Enforcing Read and Write Access Control in Vehicular Safety Services” (3/10, Threat reports). Busiest topic: Threat reports (4).",
+ "lastUpdated": "2026-12-11",
+ "briefing": "6 new stories today. Top heat: “Merit Awards 2026 Automotive Winners Across Connected Car, Electric Vehicles, Telematics, Cybersecurity and Leadership - Akron Beacon Journal” (4/10, Telematics & privacy). Busiest topic: Threat reports (3).",
  "stories": [
+  {
+   "id": "7df2df4a1fac",
+   "title": "Merit Awards 2026 Automotive Winners Across Connected Car, Electric Vehicles, Telematics, Cybersecurity and Leadership - Akron Beacon Journal",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPR0xIakZDU2RnZE02TXM3N2dUdWZHV3A4WWhyVUtKbzBCdVRLUUN6SDZ6VVBaZlpLcDFUZ2p5bHBLc1d3VGt2U2JVdFBJYXNndzQ4ZWpKaDdlR0VNbzE0dDNmaTRFTDBGX3JIbkU5MFdyMGNmcFdsc1RpY1JzQS1qZXBpQWkxVnB6RTctZlM5SS1WeGxHc3p3cmpKbk5KVTBzd2ZSREZKVTZ0dVlZSFlFMU53QWo0V01oRnFYTzBJOU02OUdmSlZqWjA0RG1xUFp2dkdSVjFRakM1bXFFazA0NC1rc3VJUkNIV2JoUFJ3X0ozNWZzNTlpU1Rkc3UyMTYwWVBv?oc=5",
+   "source": "Akron Beacon Journal",
+   "published": "2026-12-10",
+   "category": "Telematics & privacy",
+   "heat": 4,
+   "summary": "Merit Awards 2026 Automotive Winners Across Connected Car, Electric Vehicles, Telematics, Cybersecurity and Leadership Akron Beacon Journal",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "bd4b2e54ef84",
+   "title": "The Agent Runs in Ring 3: An Operating System Kernel for LLM Agents (AaOS)",
+   "url": "https://arxiv.org/abs/2612.14107",
+   "source": "arXiv cs.CR",
+   "published": "2026-12-10",
+   "category": "Threat reports",
+   "heat": 3,
+   "summary": "arXiv:2612.14107v1 Announce Type: new Abstract: LLM agents write files, run shells, and send requests with their user's authority, yet follow instructions that attackers can plant in web pages, tool descriptions, and files. Today's defenses live inside the agent, policing its text or individual tools, so the agent can influence them, a shell bypasses them, and nothing recalls an effect once it lea",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "15b7137d6891",
+   "title": "The EU Cyber Resilience Act and OEM-Based Smart Devices - Why Top-Level SBOMs Are Not Enough",
+   "url": "https://arxiv.org/abs/2612.14705",
+   "source": "arXiv cs.CR",
+   "published": "2026-12-10",
+   "category": "Supply chain & dealers",
+   "heat": 3,
+   "summary": "arXiv:2612.14705v1 Announce Type: new Abstract: European companies often buy smart devices from original equipment manufacturers (OEMs) outside the EU and sell them under their own brand. Under the Cyber Resilience Act (CRA), such a company is the manufacturer, even if the OEM develops and maintains the product. This creates a particular challenge because the manufacturer depends on technical info",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "78c88d339129",
+   "title": "CaP-Safe: Benchmarking Adversarial Robustness of Agent-Generated Robot Programs",
+   "url": "https://arxiv.org/abs/2612.13899",
+   "source": "arXiv cs.CR",
+   "published": "2026-12-10",
+   "category": "AV perception & AI",
+   "heat": 3,
+   "summary": "arXiv:2612.13899v1 Announce Type: cross Abstract: Coding agents can now program robots by iteratively developing code in simulation and delivering a standalone program that runs without the agent in the loop. However, this emerging programming paradigm introduces a new security risk: attacks against a temporary software-development agent can produce persistent, safety-critical defects in autonomou",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "6a32490fecdd",
+   "title": "EU Proposes Limits on Foreign Access to Connected Cars and Sensors · cyber.hendryadrian.com - Howl.Link",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBmOHhHNE0yNHowWWtHWWpfRkJtMGpRYU9kQmZaZ0tCcVNLcndJV3BfVHhRdlM5ZGNETXpR?oc=5",
+   "source": "Howl.Link",
+   "published": "2026-12-10",
+   "category": "Threat reports",
+   "heat": 3,
+   "summary": "EU Proposes Limits on Foreign Access to Connected Cars and Sensors · cyber.hendryadrian.com Howl.Link",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "cf7b705344c4",
+   "title": "GTA 6 Best Bulletproof Cars Guide: All 4 Armored Vehicle Locations, Protection Tests & Which Car Is Best for Escaping Police - MMOexp",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPM29yRGZZUlg5VG50WlBsdmd4VHdDQlphTVQyZmZadXhVeU1UUnVDRVRZUlk0amVZOE5uUjBIM3JfUlkzam8ycTRhbjJRakxzSTB6cDBaRDVMTEVtWHoxZGR2dlRKd09xM25MNkZjNGdURFpNUG9yUDZGQkZKQ1VuQV9ObjROTXN1aFl6T0pLRDVKamFLU0QtV1FPSGdiaFh4bGd0d1hncjB3LUxLcU9QV211clNnSGZQazJFUHV4dno5QWEzQXVmb2dGV1hfSUJGNXJzMGFPbGdZeGYyNWpqYnNRM1c3eDFP?oc=5",
+   "source": "MMOexp",
+   "published": "2026-12-10",
+   "category": "Threat reports",
+   "heat": 3,
+   "summary": "GTA 6 Best Bulletproof Cars Guide: All 4 Armored Vehicle Locations, Protection Tests & Which Car Is Best for Escaping Police MMOexp",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
   {
    "id": "b190fcc59166",
    "title": "Securing the Lifeline: Enforcing Read and Write Access Control in Vehicular Safety Services",
@@ -4433,6 +4505,12 @@
   "b190fcc59166",
   "684e76281838",
   "62f9cce7122b",
-  "3c02bc78529d"
+  "3c02bc78529d",
+  "bd4b2e54ef84",
+  "15b7137d6891",
+  "78c88d339129",
+  "7df2df4a1fac",
+  "6a32490fecdd",
+  "cf7b705344c4"
  ]
 }
