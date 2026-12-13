@@ -1,7 +1,31 @@
 {
- "lastUpdated": "2026-12-12",
- "briefing": "14 new stories today. Top heat: “In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban” (3/10, Threat reports). Busiest topic: Threat reports (7).",
+ "lastUpdated": "2026-12-13",
+ "briefing": "3 new stories today. Top heat: “Dealership Installed Security Devices Let Hackers Unlock And Disable More Than 2 Million Cars, And Some Owners Who Declined The Service Still Got The Hardware - NewsBreak: Local News & Alerts” (5/10, Keyless & access).",
  "stories": [
+  {
+   "id": "29a48b76c910",
+   "title": "Dealership Installed Security Devices Let Hackers Unlock And Disable More Than 2 Million Cars, And Some Owners Who Declined The Service Still Got The Hardware - NewsBreak: Local News & Alerts",
+   "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxNcXo0T1FfYnB3aWtmWTBYUTQwV0xORkM4M2V3NFMtWU9xWG1ydURSOFV2d3A2a2NEYVRIRWdsNkQ0R2p1Z1JYZlE1VTY4bFVCRk5fYmpycG5IaWJOU2lZR0JlamhiaFZ5d01fLWd5MmVkUzgtM2pvWDRneEx0M2t0QkY2VVVTQVgwV0M5Zk8tWEwwRndwaU1FSXR3b1VneHhSdGpISDMtU25sWnJiMGxQaFItcVBJcW8yOENqbFl0b2JDOVU0S2ZfdWI2RHFxQ0tJUi1QT1pVVTZETktrSUVMbmp6RjRsZk9SWXpueFU5cGxzbUhiSEl1QmxxMTlaeXpoN1F6RmZnUlVHbW1za2JqUU84TEtjTVRnZmRaa2NDRVJJUHIyMi1XM1ZWSEFkMFVxbkZEYW9vc0VGaTkzbkFzaUkxNVlRN3c4?oc=5",
+   "source": "NewsBreak: Local News & Alerts",
+   "published": "2026-12-12",
+   "category": "Keyless & access",
+   "heat": 5,
+   "summary": "Dealership Installed Security Devices Let Hackers Unlock And Disable More Than 2 Million Cars, And Some Owners Who Declined The Service Still Got The Hardware NewsBreak: Local News & Alerts",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "25653c89d61c",
+   "title": "Cybersecurity gaps expose weak links across India's automotive supply chain - ET Auto",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOMVExMkNHSlNaZmdFeFBzMWRmRHhQZ3hVRzd0M2NBVWZQWThtZUt4U0pYUS1kOS1LRGdCZS1fNl9DTmg2R096eEQtLWlCVXBVVmUzUzJpdk8zVkVfSldlU003QnR3T2dldzVDRTA1RjljUHRDb1ljb3QwVkVua2hWNmJaYWNUTGJTajhTVm9ZRGhHcWdOU2tmR1R4bnlncHVzaURGNG9qbGNkamJrXzJTTjN0bUNNUmJiRzhPeG5MZmdCb0V1cTYyWDVXb0hZVGYxcXJDd3YyZURQQk9kQUFUMtIB5gFBVV95cUxQR1dWMV9rOXR4RWcwOWRJR18zUENEd0dibjFxQjFzR280bllvSzZ5TGRXVDVfaGtzTlVFMV9tdlZZVUpEVVl3QzhNTGVYaklHNnVqX09RVS1ld0lnZEtmbTVZVF9vQk1WYjgzamRfMDlDU3A0dV9VbFNudnRtSnh1dDFIR28wQy1pc3hMWm04YUNkblFMaHA0S0p3elpLNXlsSktTekc0Z3NwM2FiU3V2dXRDRXFKZnlCX3FQejNzVFFKcXU3dzBRR1MtVklTaFJfSDN2bWFHaTlSeVc1akRhbHNvVTVDUQ?oc=5",
+   "source": "ET Auto",
+   "published": "2026-12-12",
+   "category": "Threat reports",
+   "heat": 3,
+   "summary": "Cybersecurity gaps expose weak links across India's automotive supply chain ET Auto",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
   {
    "id": "4a02f970000f",
    "title": "In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban",
@@ -114,6 +138,18 @@
    "id": "ac7d0d064996",
    "title": "European auto suppliers feel increasingly left behind in EV era - ET Auto",
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeHBhSlpUMjJVbFZ0VEpXMWthSmhnSW03V3BFQ2J2TXlORXg0MGg4Z3ZnTGxQdWEwa3VYSkFkN0ZyNU5lU1FILUJRS2hIZ2w1dVJiWXU4ajJUR1pZeDBrWTBIVE82VFlhQ0ZTcDRZM01MVlBqSEkxM0t3V0M1UHRCbWd0T3NhRFpSS29FVGFFWlhjQzJJNi1laThiSjdIZVVSdWg1OUhNNlBoVnFsczFtMDRhaWI5dWRRWkFJcEZoQ0tBZkxoakd0adIBzgFBVV95cUxPUlhyc24wQW9sWTNOMzBSYk92ZnAyU0ZQXzgxXzYtcUZTRjlfX3VFczFXVk0wRnlxVGRzN1BlSjRZdmxDYjBGU25rR0hXMXgyX1Y0VVRRZlA0bHoxS0RGQUttTzZYdmpnRWRaMlkzb3JtQ2lWWHpjUEIySzVXbUNBaXpSSlZhVjFhUkQxNV80STZwQTh3cjFFV0JqUnluWkNJMndPbmJrc1VGckRxaFdoTDA2aERVY0xOOFdzYzVBMEJ0QlhCdHIxai1SaTIydw?oc=5",
+   "source": "ET Auto",
+   "published": "2026-12-11",
+   "category": "Supply chain & dealers",
+   "heat": 3,
+   "summary": "European auto suppliers feel increasingly left behind in EV era ET Auto",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "e1e1df2fc175",
+   "title": "European auto suppliers feel increasingly left behind in EV era - ET Auto",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUlhyc24wQW9sWTNOMzBSYk92ZnAyU0ZQXzgxXzYtcUZTRjlfX3VFczFXVk0wRnlxVGRzN1BlSjRZdmxDYjBGU25rR0hXMXgyX1Y0VVRRZlA0bHoxS0RGQUttTzZYdmpnRWRaMlkzb3JtQ2lWWHpjUEIySzVXbUNBaXpSSlZhVjFhUkQxNV80STZwQTh3cjFFV0JqUnluWkNJMndPbmJrc1VGckRxaFdoTDA2aERVY0xOOFdzYzVBMEJ0QlhCdHIxai1SaTIyd9IBzgFBVV95cUxPUlhyc24wQW9sWTNOMzBSYk92ZnAyU0ZQXzgxXzYtcUZTRjlfX3VFczFXVk0wRnlxVGRzN1BlSjRZdmxDYjBGU25rR0hXMXgyX1Y0VVRRZlA0bHoxS0RGQUttTzZYdmpnRWRaMlkzb3JtQ2lWWHpjUEIySzVXbUNBaXpSSlZhVjFhUkQxNV80STZwQTh3cjFFV0JqUnluWkNJMndPbmJrc1VGckRxaFdoTDA2aERVY0xOOFdzYzVBMEJ0QlhCdHIxai1SaTIydw?oc=5",
    "source": "ET Auto",
    "published": "2026-12-11",
    "category": "Supply chain & dealers",
@@ -4693,6 +4729,9 @@
   "5ef694ee9284",
   "ac7d0d064996",
   "c50ab2a3967c",
-  "dbdc249d3c9f"
+  "dbdc249d3c9f",
+  "25653c89d61c",
+  "29a48b76c910",
+  "e1e1df2fc175"
  ]
 }
