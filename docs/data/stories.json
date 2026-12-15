@@ -1,7 +1,55 @@
 {
- "lastUpdated": "2026-12-14",
- "briefing": "No new stories today. Below are the latest from previous days.",
+ "lastUpdated": "2026-12-15",
+ "briefing": "4 new stories today. Top heat: “PTC adds AI to Codebeamer to accelerate automotive supply-chain compliance - digitimes” (3/10, Threat reports). Busiest topic: Threat reports (4).",
  "stories": [
+  {
+   "id": "0e2cc73df8f2",
+   "title": "MoRTH proposes Battery Aadhaar rollout from April 2028, includes electric three-wheelers - ET Auto",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPV3dLU1VwcEhCaWlVSWIxTXRUclktTUhnNjRHSUdQYm5nbGh6SzMzRnRrRThSY0FWRFpxX3BGd2RrN1NQaTREYmpxY0FIdDc5ZUQzRVZwOF9CWHBMcERHMzl3WUhQSXBOVGprLXBRWE9fYml1aFl2SkFReGdnUTJJdFI4UG4yZTI4LVZudmdZMGViMHA2NnRtZmxoY2htNjhnblZJVVFPNEdUTy1ldGRIQ095eUh1MlVTdHdaR1RMQWpvMkJPRjIyU0wzWDd1VUVaWnlnWW5jTXVaRklJUnN6MXhZYnIzWnNEbE9jZm5uc0QwUdIB9wFBVV95cUxQc3hRa2lmVEU2WTZZN0NIWUZTcDREZVJXNHpEeTB5WWZ5TElfNHV0TEJSckVVdS0tX1B6TjNSQ0RaSXZickd3OGFEYW1Ka2hvMUlFQWM4VHc1UGVsUjNRcndxOU1kYUctM3U5RElMNWptNjk5U3FXU3N0Vl8ySUE2SnBMLWJwYm1lX1BGcHlUNnhvcGFiTk1qNmdvVktGdU9JckMyMVM1S1RPbC1nS0NBM1hCRUNQUnNOcUlKR1hqR0Z5VHhoUE5yaXQtSENiRXFSX2hNRkM4TUNEM0ZvM2FXaUJYalRlS1hRTmMyZ1JVOHo1ZzFZWEZR?oc=5",
+   "source": "ET Auto",
+   "published": "2026-12-15",
+   "category": "Threat reports",
+   "heat": 3,
+   "summary": "MoRTH proposes Battery Aadhaar rollout from April 2028, includes electric three-wheelers ET Auto",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "e5df701cdaa4",
+   "title": "PTC adds AI to Codebeamer to accelerate automotive supply-chain compliance - digitimes",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWDJFTVBiQnhnUFFFbHluVmk0emU2cmU1eEtlWXNOdWZGUWZOWlRUT0VSajdMcDRXaHRQR0pLYnotT1NVNnJDcmJSc0o5aC1zelJBZE5Gc0QtZFo3N3lnbFBUUHk0ekNpX1pDMElUQzJ3YXlLSzdRRVFVNFppOEY1U0t0YkM2SUdaYTRFS0pOUFpMMlItMG14T3NPUXNsdXc?oc=5",
+   "source": "digitimes",
+   "published": "2026-12-14",
+   "category": "Threat reports",
+   "heat": 3,
+   "summary": "PTC adds AI to Codebeamer to accelerate automotive supply-chain compliance digitimes",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "8a8ccc9bc66f",
+   "title": "[Gen-AI Analysis] Automotive Industry News and Content List 2026 [Updated Daily] December 14, 2026 - Automotive Industry Portal MarkLines",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE92Z3JkeVg5ak1DUm5XY1hrLUVIRU10SWpObkk4akVEOUFqbjUxM3luVk1OTUZCQVVlOS14Wkg1WXBELXNkVG5JWVVNaXZrYl95SVhIXzBDc2JxTzQ3bUNSS19PYkd4cDFBaHBYYnlkQk1fVFVS?oc=5",
+   "source": "Automotive Industry Portal MarkLines",
+   "published": "2026-12-14",
+   "category": "Threat reports",
+   "heat": 3,
+   "summary": "[Gen-AI Analysis] Automotive Industry News and Content List 2026 [Updated Daily] December 14, 2026 Automotive Industry Portal MarkLines",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "f3b007a3865c",
+   "title": "Automotive Secure Element Chip Market Size, Share & Forecast 2036 - Fact.MR",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ZbnJfUUVQb1I2VEY1NFZBV1ZEYVh3bDliNV80VUtBanhQbEFGMWhwYk5FV0tTMTk3VFM4a1Y2alFhZkxHOUJDclNLWWxOUmpQeUJESWdjTnBwaGo1U0dTZHAwdDRXeDlET0toeVhCZ19BaEUyZ1E?oc=5",
+   "source": "Fact.MR",
+   "published": "2026-12-13",
+   "category": "Threat reports",
+   "heat": 3,
+   "summary": "Automotive Secure Element Chip Market Size, Share & Forecast 2036 Fact.MR",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
   {
    "id": "29a48b76c910",
    "title": "Dealership Installed Security Devices Let Hackers Unlock And Disable More Than 2 Million Cars, And Some Owners Who Declined The Service Still Got The Hardware - NewsBreak: Local News & Alerts",
@@ -4732,6 +4780,10 @@
   "dbdc249d3c9f",
   "25653c89d61c",
   "29a48b76c910",
-  "e1e1df2fc175"
+  "e1e1df2fc175",
+  "e5df701cdaa4",
+  "8a8ccc9bc66f",
+  "0e2cc73df8f2",
+  "f3b007a3865c"
  ]
 }
