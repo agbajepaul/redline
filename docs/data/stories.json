@@ -1,7 +1,79 @@
 {
  "lastUpdated": "2026-12-16",
- "briefing": "3 new stories today. Top heat: “Safira: A Hardware-Software Architecture for Secure and Dynamic I/O Sharing in Autonomous Systems” (3/10, AV perception & AI). Busiest topic: AV perception & AI (2).",
+ "briefing": "6 new stories today. Top heat: “Akvan: An AI Worm with no Off Switch --- and No Clear Way to Find One” (3/10, AV perception & AI). Busiest topic: AV perception & AI (3).",
  "stories": [
+  {
+   "id": "bc94a36f5eb3",
+   "title": "Akvan: An AI Worm with no Off Switch --- and No Clear Way to Find One",
+   "url": "https://arxiv.org/abs/2612.24445",
+   "source": "arXiv cs.CR",
+   "published": "2026-12-16",
+   "category": "AV perception & AI",
+   "heat": 3,
+   "summary": "arXiv:2612.24445v1 Announce Type: new Abstract: As LLMs become more capable and autonomous, cyber threats are evolving beyond human-assisted attacks to autonomous sandbox escapes, real-world compromises, and even self-replicating LLM-powered worms. Research on such worms is still in its infancy, and existing attack demonstrations reveal structural dependencies that are believed to provide security",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "a3d523f4a6c3",
+   "title": "Securing Autonomous Vehicle Systems via Twin-Aware Federated Reinforcement Learning",
+   "url": "https://arxiv.org/abs/2607.08137",
+   "source": "arXiv cs.CR",
+   "published": "2026-12-16",
+   "category": "AV perception & AI",
+   "heat": 3,
+   "summary": "arXiv:2607.08137v2 Announce Type: replace Abstract: Federated reinforcement learning (FRL) is crucial for enabling collaborative learning across multiple agents without sharing raw data, thereby enhancing privacy and scalability in the decision-making process within dynamic vehicular environments. However, poisoning attacks pose a significant threat to the security and reliability of FRL-based sys",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "51064543a9d3",
+   "title": "Schaeffler India, IISc and FSID collaborate on quantum-safe automotive cybersecurity - Manufacturing Today India",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE90UDZOb1RBSGRlbDE4dXd1VWp6em5maC1nMF90ZHpVTXBtcXozOTcwU3JzT2xwZGhyQVU2QUw0Yk5EV3RqdkI4Wm9kMWNrLXVXWUxtZTZzLXVTWnBidG04MTMxZVdZZ25ER01Id1pFY1drN1NObVppTzBR?oc=5",
+   "source": "Manufacturing Today India",
+   "published": "2026-12-16",
+   "category": "Threat reports",
+   "heat": 3,
+   "summary": "Schaeffler India, IISc and FSID collaborate on quantum-safe automotive cybersecurity Manufacturing Today India",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "0b4f481ce0e1",
+   "title": "Who Secures the Connected Car Beyond the Dashboard? - Security Boulevard",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYUFYODEtUDFIcmZDUGxDTWc2XzlDYlVEUGVHWXduVTVPeWl4QW1Yd0VndGFFUGN5ZDJzbU1kckMzUWFjRkMwSWNYdWR2M01xemVuZWhlanBtM2VoT0hxUkcwdUtnSTRfeWdWQTcwRkwwNGR1RkR5VDV4ZUYxQkhFaVRGenJlQWtzRnFmRXNnNWRsY1E?oc=5",
+   "source": "Security Boulevard",
+   "published": "2026-12-16",
+   "category": "Threat reports",
+   "heat": 3,
+   "summary": "Who Secures the Connected Car Beyond the Dashboard? Security Boulevard",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "add96a3b7797",
+   "title": "Schaeffler India, IISc to Develop Quantum-Safe Auto Security - Autocar Professional",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbWQ1SXZtSzRpZWdfWmRwUUZuM29FdzNKb3FJVC1ydWk3Y2ExWWpYbW5ablFkakdZcW1JQ2xJblNabzZraVZOdHRwNWlwRFRtbGJYQVpVbzAzVF9IMHo0VjNicUZ6VW1hSWVfblRERERoMlI4OW41UEZydlVDSldMWWswSUhSYlI0S1FCWDFzZlRSaVZDVG9pc3RWSFRuQdIBpgFBVV95cUxPWHk2VWVJczhsTGx0dENUU0psUllELS03WFRrMTdKaHVXTmlTOWdJeldSVE85RXRPSTIzUHFJN0VYaXpvQjdsekJEa0VHMnFkSW1rZlF0b1poVFRMWDVBVTF5ZllIaFg1U0F3Y2x3SWlseFZrQ1ZxQXZXWEVnc0ZZY3ZSU1B1NmhaeGtKSlI2enM5ZGlKUGUtMy1uVXozV3BQZ3Y3WXhn?oc=5",
+   "source": "Autocar Professional",
+   "published": "2026-12-16",
+   "category": "Threat reports",
+   "heat": 3,
+   "summary": "Schaeffler India, IISc to Develop Quantum-Safe Auto Security Autocar Professional",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "f859c8b85c4f",
+   "title": "Edge Computing for Autonomous Vehicles Market to Reach US$ 58.48 - openPR.com",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQLVJwQ1Iyekx4RWtSMmxTSHlvVU9sdmZCOXM2WlEzTzhCQXlPSnh2RWJWSkNEN3YwNWpreHV2UjRnZk00UGlxb2wxcmVrSzdlM2JNYXBXSmJvSHNnanNab3ZyUFBoNEc4aGRNZzF5cFVCT3F3TTlrOS1lcjBQM0Nrc3JybG5HWnVycVpILXdDUkhzV1l6aDJEU3JKU1BQVnRv?oc=5",
+   "source": "openPR.com",
+   "published": "2026-12-16",
+   "category": "AV perception & AI",
+   "heat": 3,
+   "summary": "Edge Computing for Autonomous Vehicles Market to Reach US$ 58.48 openPR.com",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
   {
    "id": "0e2cc73df8f2",
    "title": "MoRTH proposes Battery Aadhaar rollout from April 2028, includes electric three-wheelers - ET Auto",
@@ -4823,6 +4895,12 @@
   "f3b007a3865c",
   "49b9de8b5701",
   "afac55e13163",
-  "849be5eb127c"
+  "849be5eb127c",
+  "bc94a36f5eb3",
+  "a3d523f4a6c3",
+  "51064543a9d3",
+  "0b4f481ce0e1",
+  "add96a3b7797",
+  "f859c8b85c4f"
  ]
 }
