@@ -1,6 +1,6 @@
 {
- "lastUpdated": "2026-12-15",
- "briefing": "4 new stories today. Top heat: “PTC adds AI to Codebeamer to accelerate automotive supply-chain compliance - digitimes” (3/10, Threat reports). Busiest topic: Threat reports (4).",
+ "lastUpdated": "2026-12-16",
+ "briefing": "3 new stories today. Top heat: “Safira: A Hardware-Software Architecture for Secure and Dynamic I/O Sharing in Autonomous Systems” (3/10, AV perception & AI). Busiest topic: AV perception & AI (2).",
  "stories": [
   {
    "id": "0e2cc73df8f2",
@@ -11,6 +11,42 @@
    "category": "Threat reports",
    "heat": 3,
    "summary": "MoRTH proposes Battery Aadhaar rollout from April 2028, includes electric three-wheelers ET Auto",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "49b9de8b5701",
+   "title": "Safira: A Hardware-Software Architecture for Secure and Dynamic I/O Sharing in Autonomous Systems",
+   "url": "https://arxiv.org/abs/2612.19329",
+   "source": "arXiv cs.CR",
+   "published": "2026-12-15",
+   "category": "AV perception & AI",
+   "heat": 3,
+   "summary": "arXiv:2612.19329v1 Announce Type: new Abstract: As autonomous vehicles evolve into increasingly interconnected and cooperative systems, they must support multiple, potentially untrusted software components and stakeholders sharing sensing, computation, and I/O resources. This shift toward multi-tenant autonomous systems enables collaborative perception and flexible functionality but introduces fun",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "afac55e13163",
+   "title": "P$^3$GPT: A Dynamic Penetration Path Planning Framework for Cybersecurity Assessment Driven by LLMs",
+   "url": "https://arxiv.org/abs/2612.20711",
+   "source": "arXiv cs.CR",
+   "published": "2026-12-15",
+   "category": "AV perception & AI",
+   "heat": 3,
+   "summary": "arXiv:2612.20711v1 Announce Type: new Abstract: With the growing scale and complexity of modern network systems, ensuring cybersecurity has become an increasingly formidable challenge. Penetration testing path planning is a core component of penetration testing, which is the most widely adopted approach for proactively identifying threats and assessing system security. However, traditional methods",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "849be5eb127c",
+   "title": "Global automakers build defenses against remote carjacking - digitimes",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdndjMVFnTHMzNUVHVnFKRWRhVnBfbERmRGtfU3ExSkF1TS1EVjVLODA5Nm9oZmhUd3ZYcmNaaV9ycnBKb2M1X1c3WTFJU1B0YWlLZm4zQ2NmeTFsUDR5STQtVHExZWhuWGhvRVgyOGQ0SXpid2VoWXVSNzA4THlPUUpkMVloOC1qeE4zZUZVMjdrTXYtYnVZWU84cHRYTGVqY0FqLWpmYWE?oc=5",
+   "source": "digitimes",
+   "published": "2026-12-15",
+   "category": "Threat reports",
+   "heat": 3,
+   "summary": "Global automakers build defenses against remote carjacking digitimes",
    "whyItMatters": "",
    "researchAngle": ""
   },
@@ -4784,6 +4820,9 @@
   "e5df701cdaa4",
   "8a8ccc9bc66f",
   "0e2cc73df8f2",
-  "f3b007a3865c"
+  "f3b007a3865c",
+  "49b9de8b5701",
+  "afac55e13163",
+  "849be5eb127c"
  ]
 }
