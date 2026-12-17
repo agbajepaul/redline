@@ -1,7 +1,91 @@
 {
- "lastUpdated": "2026-12-16",
- "briefing": "6 new stories today. Top heat: “Akvan: An AI Worm with no Off Switch --- and No Clear Way to Find One” (3/10, AV perception & AI). Busiest topic: AV perception & AI (3).",
+ "lastUpdated": "2026-12-17",
+ "briefing": "7 new stories today. Top heat: “AgentOrdeal: A Reproducible Benchmark for Security Evaluation of Autonomous AI Agents” (3/10, AV perception & AI). Busiest topic: Threat reports (4).",
  "stories": [
+  {
+   "id": "8e5e4895509f",
+   "title": "AgentOrdeal: A Reproducible Benchmark for Security Evaluation of Autonomous AI Agents",
+   "url": "https://arxiv.org/abs/2612.25601",
+   "source": "arXiv cs.CR",
+   "published": "2026-12-17",
+   "category": "AV perception & AI",
+   "heat": 3,
+   "summary": "arXiv:2612.25601v1 Announce Type: new Abstract: Agent security results are usually reported as a scanner run: a tool version, a target, and a pass or fail count. The scenario set, scoring rule, and run conditions are rarely pinned, so results cannot be compared or re-run. We present AgentOrdeal, a benchmark specified before it is implemented. Specification 1.0 defines a fixed battery of 91 securit",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "67f145d762d0",
+   "title": "Control Protocols for Mitigating Covert Malicious Fine-tuning Attacks from Internally Deployed Agents",
+   "url": "https://arxiv.org/abs/2612.26858",
+   "source": "arXiv cs.CR",
+   "published": "2026-12-17",
+   "category": "AV perception & AI",
+   "heat": 3,
+   "summary": "arXiv:2612.26858v1 Announce Type: new Abstract: Frontier AI agents are being internally deployed at AI companies to automate AI R&D. Malicious developers, or misaligned agents, could sabotage internal AI R&D to achieve their own ends. We study covert malicious fine-tuning (CMFT) attacks, such as inserting backdoors or instilling secret loyalties into models. We investigate whether frontier agents ",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "a03bf16419a2",
+   "title": "Legate: Trust-Boundary Conformance Testing for AI-Integrated Software",
+   "url": "https://arxiv.org/abs/2612.25269",
+   "source": "arXiv cs.CR",
+   "published": "2026-12-17",
+   "category": "AV perception & AI",
+   "heat": 3,
+   "summary": "arXiv:2612.25269v1 Announce Type: cross Abstract: AI is being integrated into high-stakes, citizen-facing software faster than it can be assured, and the governments regulating it write policy they can neither implement nor verify at scale. We present Legate, an expert-driven, report-only harness that assesses an AI-integrated system -- from a single model call to an autonomous agent -- by reconst",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "59be318ac391",
+   "title": "Schaeffler India, IISc Partner to Develop Quantum-Safe Cybersecurity for Automotive Electronics - Electronics For You BUSINESS",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNblEzVXQ4MTlsYTZTZUxxS2xnamR3QlhiZzdQc09IUjdEWWJmVElKNUZHSXN0QzFXZHJlY3JfaDdYWTBNMThMcEwyWnFnSm5vV2MwY0M0c0pOZ0JRdkh5bU10ZVpjdVlHUG1uVjVxRkFTc3FLQVpubERyMGxjVnJSM25DcXRlWnlodzg2Z0dDNzJYekNEYTFwZ1NjLU03TEt0djdreGdlTzdoUTBQWDBNTFVPU0ZXSERJRWp5eU15akJmQTBiS3lhM2dNeWUzV19Eb2Iwd3RDSVpCRkk?oc=5",
+   "source": "Electronics For You BUSINESS",
+   "published": "2026-12-17",
+   "category": "Threat reports",
+   "heat": 3,
+   "summary": "Schaeffler India, IISc Partner to Develop Quantum-Safe Cybersecurity for Automotive Electronics Electronics For You BUSINESS",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "69973068221f",
+   "title": "Stellantis Pauses Production, Section 301 Risks: The Week in Auto - Mexico Business News",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWXhGQVFBR0xQcDRwUU5rdjFkNU82aWRHNHRtVm5iczBKLTJKRm5JQkMwb2RyMmdQVUNDemRoR3ZXT2V1MmRZRTVPaUljcFNRMTBSdm94dnBPb2ZhWnR6SDVCMlA4Y2JfTlg0VXFtY09JTHU1dnlObFd1dG9yUkhNTXI0WTVIRnUxZzFEcHQxWk95N3JMYmR4TW1KUE9qT0lYSlE?oc=5",
+   "source": "Mexico Business News",
+   "published": "2026-12-17",
+   "category": "Threat reports",
+   "heat": 3,
+   "summary": "Stellantis Pauses Production, Section 301 Risks: The Week in Auto Mexico Business News",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "951ad7eb090c",
+   "title": "Quantum-Safe Security Moves Into Automotive Electronics as Industry and Academia Test Lightweight Cryptography - CXOToday.com",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVWhBY2xGQkJLMnEwMXRjc0hNQVpHaXNzYzctMHRaQVY4LUdhekZ3Qjh2UXRxYnMwZDVRWHF0ODJkbWVTU2czT3puRWpJWVVnRlBZazhFSXdRS0FpaHM2czU3bUxKVzcxUGtNb2dUZG5peDViQTNxYWxRRVdNUnBNNg?oc=5",
+   "source": "CXOToday.com",
+   "published": "2026-12-17",
+   "category": "Threat reports",
+   "heat": 3,
+   "summary": "Quantum-Safe Security Moves Into Automotive Electronics as Industry and Academia Test Lightweight Cryptography CXOToday.com",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "d12f6f340ada",
+   "title": "How India Plans to Make Cars, Buses and Trucks Safer: Key Takeaways From Pune CIRT Summit - Punekar News",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUUFETk9nSzJwZkZVbU9lNmRYUlduLUIzOGpOSm1xWS00clRpamZZR3p0eXc1STc5WG5VeFVsSXVZQ2o4VXdOb1puWHV2ZXliaHdsdXktZ0Utekk0ampUWUo2MUNrQnFoaU9RelRHX2tyTXdCbnd1cnFFZ2NjbFRoR1lZQXhOLXo3SjhJelBvNURSWEktZG5IeFdXRm9hTWtCVWFRc0hXUHh0bTVyY3k1QkFnNElIUQ?oc=5",
+   "source": "Punekar News",
+   "published": "2026-12-17",
+   "category": "Threat reports",
+   "heat": 3,
+   "summary": "How India Plans to Make Cars, Buses and Trucks Safer: Key Takeaways From Pune CIRT Summit Punekar News",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
   {
    "id": "bc94a36f5eb3",
    "title": "Akvan: An AI Worm with no Off Switch --- and No Clear Way to Find One",
@@ -4901,6 +4985,13 @@
   "51064543a9d3",
   "0b4f481ce0e1",
   "add96a3b7797",
-  "f859c8b85c4f"
+  "f859c8b85c4f",
+  "8e5e4895509f",
+  "67f145d762d0",
+  "a03bf16419a2",
+  "59be318ac391",
+  "69973068221f",
+  "951ad7eb090c",
+  "d12f6f340ada"
  ]
 }
