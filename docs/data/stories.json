@@ -1,7 +1,55 @@
 {
- "lastUpdated": "2026-12-17",
- "briefing": "7 new stories today. Top heat: “AgentOrdeal: A Reproducible Benchmark for Security Evaluation of Autonomous AI Agents” (3/10, AV perception & AI). Busiest topic: Threat reports (4).",
+ "lastUpdated": "2026-12-18",
+ "briefing": "4 new stories today. Top heat: “Queclink takes Gold at Merit Awards advancing commercial fleet safety - American Journal of Transportation” (4/10, Threat reports). Busiest topic: Threat reports (3).",
  "stories": [
+  {
+   "id": "1c6e4f93bde9",
+   "title": "Introducing SHARP: Autonomous, Host-Agnostic Behavioural Detection from Raw Endpoint Telemetry",
+   "url": "https://arxiv.org/abs/2612.28412",
+   "source": "arXiv cs.CR",
+   "published": "2026-12-18",
+   "category": "AV perception & AI",
+   "heat": 3,
+   "summary": "arXiv:2612.28412v1 Announce Type: new Abstract: Cyber threat intelligence is shared at different levels of abstraction, from high-level adversary trends and techniques to specific indicators of compromise, such as file names, hashes, and IP addresses. Detection often relies on such indicators, which sit at the bottom of the Pyramid of Pain and are easily evaded by changing adversary-controlled art",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "551dba96f8fd",
+   "title": "CIRT summit focuses on next-generation vehicle safety | Hindustan Times - Hindustan Times",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaDg1bUoyR0l3V3RJMmpSMDFGNFMzQThHWW1GZGhtZllDQkxUVWZGRTRzQW81aDhZQkVMeWtkbmxUbmx1OTF2ZlI0UnhVTlp4bWZBejFKRUIzbldxWkh3Q19mWngxRUhwVW9YT0Yxck5fbG1STC1rYkl2ZldhYmJPTm00WnJKZ3BWdGJIR09LWUNGVzZxb2ZQNUxsa3VGc0UtNDF2elVZem9VTnVETFVNb2tRS1VaSUlpbkhHU3ZrY9IBxAFBVV95cUxNUDZWSmVBd2tLRjBtRzFKaVQwRUNGRUI3Rjc3Z3NycV9fUjl4dDFlOFBPY0lWUXB3NExIZDJPb0N4NWprR2I0RXRoeDBaN1BJZDc2MTExOUdvX3RZQ1BEdlc5OTNRb3UzV2JYS1VhbUdxTU5pbTVLczYyUUdMVWVhUGxOb01CZnBMX0FfVmRYaDVKc2p4My1BT2ZOZFJRRjE1U1N6bVF1TWVsLV9Rc01mX3gwNldFSWl6V0kyc3VTdEc2MTN1?oc=5",
+   "source": "Hindustan Times",
+   "published": "2026-12-18",
+   "category": "Threat reports",
+   "heat": 3,
+   "summary": "CIRT summit focuses on next-generation vehicle safety | Hindustan Times Hindustan Times",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "c6d077e128a5",
+   "title": "Queclink takes Gold at Merit Awards advancing commercial fleet safety - American Journal of Transportation",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOS0Fsc0o4d2t3R1l3V014V0k1VFVJRG1PX3gwYlNVNUpGTk9GY3VvdGJ0dXQzMFduS25UaWRHZXlqN1UtYlRmcUF1UHhFeUpNczE0LU4zVE1CVEtUTUZQZFFkT3lQajRhZ3BlME9ub1B5X09KaUQ4ZkV1a09pcTFLeXkzc0VwOUtxTG5RRTBtdnpaeEdmRG93Zy1JWQ?oc=5",
+   "source": "American Journal of Transportation",
+   "published": "2026-12-17",
+   "category": "Threat reports",
+   "heat": 4,
+   "summary": "Queclink takes Gold at Merit Awards advancing commercial fleet safety American Journal of Transportation",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "ec9a7a1732e8",
+   "title": "Queclink takes Gold at Merit Awards for advancing commercial fleet safety - HGV Ireland",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYTVWOXNETW95VW1KZnhBQUYyMlg2Tk0xaGtyaFUwaURCb19USkpxXzlvWm9sWUFwU0lqeVhoVGg1am5abEN4UzhCZmJIcGkzUFM0R0RtdjFOakZ0a19SX3JCNnJHaENQcGY1VnJKNUNVM011WnpmV2gwZVJvcTNwcVZHM1Q3SWFTS1dsZXQ0Tkk5aHZLVFBHcHVMTTlKWlJadV93?oc=5",
+   "source": "HGV Ireland",
+   "published": "2026-12-17",
+   "category": "Threat reports",
+   "heat": 4,
+   "summary": "Queclink takes Gold at Merit Awards for advancing commercial fleet safety HGV Ireland",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
   {
    "id": "8e5e4895509f",
    "title": "AgentOrdeal: A Reproducible Benchmark for Security Evaluation of Autonomous AI Agents",
@@ -4992,6 +5040,10 @@
   "59be318ac391",
   "69973068221f",
   "951ad7eb090c",
-  "d12f6f340ada"
+  "d12f6f340ada",
+  "1c6e4f93bde9",
+  "c6d077e128a5",
+  "551dba96f8fd",
+  "ec9a7a1732e8"
  ]
 }
