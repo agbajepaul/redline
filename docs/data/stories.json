@@ -1,6 +1,6 @@
 {
- "lastUpdated": "2026-12-18",
- "briefing": "4 new stories today. Top heat: “Queclink takes Gold at Merit Awards advancing commercial fleet safety - American Journal of Transportation” (4/10, Threat reports). Busiest topic: Threat reports (3).",
+ "lastUpdated": "2026-12-19",
+ "briefing": "2 new stories today. Top heat: “US Congress approves 15-year ban on Chinese vehicles and connected car technology - Beinsure” (3/10, Threat reports). Busiest topic: Threat reports (2).",
  "stories": [
   {
    "id": "1c6e4f93bde9",
@@ -23,6 +23,30 @@
    "category": "Threat reports",
    "heat": 3,
    "summary": "CIRT summit focuses on next-generation vehicle safety | Hindustan Times Hindustan Times",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "3290e50657c1",
+   "title": "US Congress approves 15-year ban on Chinese vehicles and connected car technology - Beinsure",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA1bDlROEs2VHZKLW5haVpWazZxZU4zdVZPQlh0b1VycHBxRE9NWVUwSVJqRVhYWERGZThkYjBmVVhNU2dpY1VfeTVDZjcyUk1Rc0JZTGxkeEVkUm9BZi1TeHc0b05UMmhZRl9QemN3cHZ3R0l4ckE?oc=5",
+   "source": "Beinsure",
+   "published": "2026-12-18",
+   "category": "Threat reports",
+   "heat": 3,
+   "summary": "US Congress approves 15-year ban on Chinese vehicles and connected car technology Beinsure",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "260019578152",
+   "title": "Cybersecurity: Yes, They Will Hack Your Car - Legal 500",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPakRYM3lQZkI1ZzNfX1B3eEJyT1huVlFmWC16bTUyTThMMnhZZEhXRnFucnROeDFjWE9QZGo5em5hb1ZmLU9NRjRuTXRPSHQyeVZLWnhRUFV1cndSZGRIR0dsWWVYTThhN2c0YzdIMHAxYWdGeHBQNFhGc2xLRmdSMWpKREdFaUlseC0yREpycURZN2htd0xaejJzR0dPbjJ5QUZfTE1n?oc=5",
+   "source": "Legal 500",
+   "published": "2026-12-18",
+   "category": "Threat reports",
+   "heat": 3,
+   "summary": "Cybersecurity: Yes, They Will Hack Your Car Legal 500",
    "whyItMatters": "",
    "researchAngle": ""
   },
@@ -5044,6 +5068,8 @@
   "1c6e4f93bde9",
   "c6d077e128a5",
   "551dba96f8fd",
-  "ec9a7a1732e8"
+  "ec9a7a1732e8",
+  "3290e50657c1",
+  "260019578152"
  ]
 }
