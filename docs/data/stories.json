@@ -1,7 +1,55 @@
 {
- "lastUpdated": "2026-12-19",
- "briefing": "2 new stories today. Top heat: “US Congress approves 15-year ban on Chinese vehicles and connected car technology - Beinsure” (3/10, Threat reports). Busiest topic: Threat reports (2).",
+ "lastUpdated": "2026-12-20",
+ "briefing": "4 new stories today. Top heat: “South Korea's Level 4 Driverless Shuttle Stops on Its Own at Intersections: A Visit to the Hwaseong Test Site - BigGo Finance” (3/10, Threat reports). Busiest topic: Threat reports (4).",
  "stories": [
+  {
+   "id": "2d0e17baaf42",
+   "title": "South Korea's Level 4 Driverless Shuttle Stops on Its Own at Intersections: A Visit to the Hwaseong Test Site - BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5TVzdCdzVjQllsOUp2MXFMcjRmdlU0Q0Zhb21rYVhsZ3ljbmpSc0RzWUhUR19aMmJyZVo5SWhCcnNWLTNWQnVYUVRjY0llMW9oeEtjMC16b3B1aVRoQWY2d0p3RzhvUU4yTDBfb3VNTHJNS2Z3SlE?oc=5",
+   "source": "BigGo Finance",
+   "published": "2026-12-20",
+   "category": "Threat reports",
+   "heat": 3,
+   "summary": "South Korea's Level 4 Driverless Shuttle Stops on Its Own at Intersections: A Visit to the Hwaseong Test Site BigGo Finance",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "7d63fb570af3",
+   "title": "A young man in crisis was brought down from the top of a car park by police who let him go, and just hours later he was dead. Concerns have been raised that a similar fatal mistake could happen again without further intervention. James Farley, better known as Jay, died after falling from Bootle Stra",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNTJ4RHo3NnpRZnlPa1BkZnJLaXFtSC10Wk5kSW9Qb3gxNXpoSGd2cDB1OG9TMTBaczZkaXdkWm9hOTlfckFQNFNjb0tjQXYwdE8tclA0ZTNZeGNfTFBodjRPRjl6VTF3bE9QTUtnT1lmc0FvMVItUm1MY2lTbktXSkVaRkdXbU1kakFyM2RpUkNzdWFHSjZJR1VUUjZQNExzTFVXRGFTNEpIYmFidTZRUlZEaEE2TGFqSEFSSHduUW1GdTUyckVkNkpkWklyT1Z6OGk3TjBGdWdDemt3RnE3OQ?oc=5",
+   "source": "Facebook",
+   "published": "2026-12-20",
+   "category": "Threat reports",
+   "heat": 3,
+   "summary": "A young man in crisis was brought down from the top of a car park by police who let him go, and just hours later he was dead. Concerns have been raised that a similar fatal mistake could happen again without further intervention. James Farley, better known as Jay, died after falling from Bootle Strand car park at around 10.45am on April 11, 2023. Jay Farley was known to mental health services and ",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "629155670674",
+   "title": "Congress Approves 15 Year Ban on Chinese Vehicle Technology - Peradaban.id",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0yamV1VG9XYWtJYzRZaFpJTjc3SGZrb0dianFwMzI3am95MnZuV2tUc20xV0VnREcxZXJnTzUxZkk3Wi1CWmNzOVBoNi1CX21kQ2FWWEEwOFN3RjRVTEtJN2JuUy1ZdEEwZnctZTA1SUU?oc=5",
+   "source": "Peradaban.id",
+   "published": "2026-12-19",
+   "category": "Threat reports",
+   "heat": 3,
+   "summary": "Congress Approves 15 Year Ban on Chinese Vehicle Technology Peradaban.id",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "05fe7402aa10",
+   "title": "Connected Vehicle Security Act: China Rare Earth Impact - Rare Earth Exchanges",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1zc3NRN3JPcUtvRUlBNHd3YTFSRVlhWnp5WWhtZU02Q1VrR1FrM0pKUEF2Y3QtTFdqMFI4Q29HRjJDRjBBNXhTd3dJUjdIRlR0VDJMdjhxdnRDZ3NBMUcwb0dyZDM0OVpBOVVWdEZLbmlqeTZZdnVwZTJ1bTdBUQ?oc=5",
+   "source": "Rare Earth Exchanges",
+   "published": "2026-12-19",
+   "category": "Threat reports",
+   "heat": 3,
+   "summary": "Connected Vehicle Security Act: China Rare Earth Impact Rare Earth Exchanges",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
   {
    "id": "1c6e4f93bde9",
    "title": "Introducing SHARP: Autonomous, Host-Agnostic Behavioural Detection from Raw Endpoint Telemetry",
@@ -5070,6 +5118,10 @@
   "551dba96f8fd",
   "ec9a7a1732e8",
   "3290e50657c1",
-  "260019578152"
+  "260019578152",
+  "2d0e17baaf42",
+  "629155670674",
+  "05fe7402aa10",
+  "7d63fb570af3"
  ]
 }
