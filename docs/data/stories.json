@@ -1,7 +1,31 @@
 {
- "lastUpdated": "2026-12-20",
- "briefing": "4 new stories today. Top heat: “South Korea's Level 4 Driverless Shuttle Stops on Its Own at Intersections: A Visit to the Hwaseong Test Site - BigGo Finance” (3/10, Threat reports). Busiest topic: Threat reports (4).",
+ "lastUpdated": "2026-12-21",
+ "briefing": "4 new stories today. Top heat: “When Signs Give the Orders: A Security Analysis of Tool Hijacking by Indirect Prompt Injection in Agentic Autonomous Driving” (3/10, AV perception & AI). Busiest topic: AV perception & AI (2).",
  "stories": [
+  {
+   "id": "e0abb4f3b192",
+   "title": "When Signs Give the Orders: A Security Analysis of Tool Hijacking by Indirect Prompt Injection in Agentic Autonomous Driving",
+   "url": "https://arxiv.org/abs/2612.29683",
+   "source": "arXiv cs.CR",
+   "published": "2026-12-21",
+   "category": "AV perception & AI",
+   "heat": 3,
+   "summary": "arXiv:2612.29683v1 Announce Type: new Abstract: The shift from the standalone use of Large Language Models (LLMs) and Vision-Language Models (VLMs) to agentic deployment, in which models invoke tools and act on external information, introduces new attack surfaces. In agentic systems, tool invocation serves as a primary mechanism for performing actions. Since tool selection depends on the agent's i",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "9edc736ab498",
+   "title": "SHARP: Stealthy Adversarial Road Patch Attack on Monocular Depth Estimation",
+   "url": "https://arxiv.org/abs/2612.30118",
+   "source": "arXiv cs.CR",
+   "published": "2026-12-21",
+   "category": "AV perception & AI",
+   "heat": 3,
+   "summary": "arXiv:2612.30118v1 Announce Type: cross Abstract: Monocular depth estimation (MDE) predicts scene depth from a single RGB image and is widely used in autonomous driving systems. However, MDE models are vulnerable to adversarial perturbations that induce erroneous depth predictions. Existing adversarial patch attacks typically place a patch on the target vehicle or on the nearby road surface to dri",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
   {
    "id": "2d0e17baaf42",
    "title": "South Korea's Level 4 Driverless Shuttle Stops on Its Own at Intersections: A Visit to the Hwaseong Test Site - BigGo Finance",
@@ -23,6 +47,30 @@
    "category": "Threat reports",
    "heat": 3,
    "summary": "A young man in crisis was brought down from the top of a car park by police who let him go, and just hours later he was dead. Concerns have been raised that a similar fatal mistake could happen again without further intervention. James Farley, better known as Jay, died after falling from Bootle Strand car park at around 10.45am on April 11, 2023. Jay Farley was known to mental health services and ",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "4b1248414c04",
+   "title": "Investigation underway into collision between vehicle and motorcycle - CTV News",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYjV6Z3loWWI1N1JOcUxzLXNoNldTdllMcjFyOGhVd29OQzZxUGVsYU8yQ0Rsd1k4bFRlX2ViOV90MUx0Uy1kbnhjdzdteS1JUWg4Tnd3Qkt0U24wNEhrdkR2eGFOQ2NKNE5lU0xmcVFWU3FJUng0TTZCcjJkUFNTVDJ4clF4N0RFb3ZDNkZjMkQtRFhjSlVLb0hjNzBNVFE1RWhDYUppeG9VU0dk?oc=5",
+   "source": "CTV News",
+   "published": "2026-12-20",
+   "category": "Threat reports",
+   "heat": 3,
+   "summary": "Investigation underway into collision between vehicle and motorcycle CTV News",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "c9b27cf772be",
+   "title": "Bizarre incident in Nakhon Ratchasima on Friday saw car remote control systems fail causing local panic - Thai Examiner",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNME1sMTh4Vk9yUUlhSF9manBEVnJHeU4zSkdBbk9hZFE3TjlHSUZTaGlZM25Qbi14Z0JsbUxnSENwZGN4Y18zNkwzTXVzVjNROXMxVFdVdVpyOGRkTWl5NzNCSkNudngzandVWUlRRmFOWkRnc2hheUVXRmFneGJpckxMbHdpNEtScU12NFRwdlpHUTZtUmJhSXN1QU1RcVB3bFVzWk56MG9nY3RLSkJyUWpFZlYyelN4SmJZamU3S0N2UVBOOGN6WE1wNVdodlRRbHB2QXdqOWI2cWFFb0hiZTJJY0VicGU1a0lNX3poVzh5T1doRHdhRw?oc=5",
+   "source": "Thai Examiner",
+   "published": "2026-12-20",
+   "category": "Threat reports",
+   "heat": 3,
+   "summary": "Bizarre incident in Nakhon Ratchasima on Friday saw car remote control systems fail causing local panic Thai Examiner",
    "whyItMatters": "",
    "researchAngle": ""
   },
@@ -5122,6 +5170,10 @@
   "2d0e17baaf42",
   "629155670674",
   "05fe7402aa10",
-  "7d63fb570af3"
+  "7d63fb570af3",
+  "e0abb4f3b192",
+  "9edc736ab498",
+  "4b1248414c04",
+  "c9b27cf772be"
  ]
 }
