@@ -1,7 +1,55 @@
 {
- "lastUpdated": "2026-12-21",
- "briefing": "4 new stories today. Top heat: “When Signs Give the Orders: A Security Analysis of Tool Hijacking by Indirect Prompt Injection in Agentic Autonomous Driving” (3/10, AV perception & AI). Busiest topic: AV perception & AI (2).",
+ "lastUpdated": "2026-12-22",
+ "briefing": "5 new stories today. Top heat: “From Prompts to Payloads: The Evolution of LLM-Powered Offensive Cyber Operations” (3/10, AV perception & AI). Busiest topic: AV perception & AI (2).",
  "stories": [
+  {
+   "id": "10ffa49ed226",
+   "title": "From Prompts to Payloads: The Evolution of LLM-Powered Offensive Cyber Operations",
+   "url": "https://arxiv.org/abs/2612.31460",
+   "source": "arXiv cs.CR",
+   "published": "2026-12-22",
+   "category": "AV perception & AI",
+   "heat": 3,
+   "summary": "arXiv:2612.31460v1 Announce Type: new Abstract: Large Language Models (LLMs) are increasingly being integrated into offensive cyber operations, shifting from offline productivity assistants to autonomous agents. While industry reports document isolated campaigns and academic research demonstrates experimental Proof-of-Concept (PoC) tools, the security community lacks a systematic measurement of ho",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "2135a2604b5f",
+   "title": "Delay, Detect, or Mislead? What Cyber Deception Does to Attacks by LLM Agents",
+   "url": "https://arxiv.org/abs/2612.32096",
+   "source": "arXiv cs.CR",
+   "published": "2026-12-22",
+   "category": "AV perception & AI",
+   "heat": 3,
+   "summary": "arXiv:2612.32096v1 Announce Type: new Abstract: Large language model (LLM) agents can now carry out cyber attacks autonomously. Cyber deception, which plants decoys on the target, has been proposed to delay, detect, and mislead them. Prior studies use decoys that are the same on every target, and they do not report what the agent does with a decoy during a full attack. We measure this for two kind",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "b89831e62db0",
+   "title": "Vehicle to Everything V2x Cybersecurity Market in Europe: Size, Trends and Forecast to 2035 - IndexBox",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbWhTZGJCMFBQaUQtNFRTTjA0YlctMGUtX3diWEUxdzdtRXBPSGE1OWlPblRqcGVXV2gzeC05VjJEZFJ0VjNFRkRkMURKSTZMSm9QSnBNOHZvckpoWjFRcTlwVzVKVG02SmRPdjRFOWJUalV5Y1VtYndjVEJrbGRneVlIMVJXZnl4THk0ODhXQ2xrOFFRLW82TDhMT09ibXRudEZJdEo0dWhxbHlqeXFUM1ZXWmtvZTFPOFdWVHltUmFkVl9ycUE?oc=5",
+   "source": "IndexBox",
+   "published": "2026-12-22",
+   "category": "Cellular & radio",
+   "heat": 3,
+   "summary": "Vehicle to Everything V2x Cybersecurity Market in Europe: Size, Trends and Forecast to 2035 IndexBox",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "add3fcded0ac",
+   "title": "NHTSA asks whether emergency braking systems should be able to hit pedestrians at low speeds - Automotive News",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMEFvSjdCN2NrZFlsYzZVbEdwejVPb1JVQW5kOW5ESFl1MDdQWlgtY19iUHg2TklqUVhrZS1QcllXMnFPNGoycVJDNzVNSlR5SWF6RGMzeEw3SlJKYUhfLWYzZ2t5WVg5X1Bpa0VuVVg0bm5GZ0FKVnZ2RXR0all5eFVRY2NYSzA2bUJGWQ?oc=5",
+   "source": "Automotive News",
+   "published": "2026-12-22",
+   "category": "Policy & regulation",
+   "heat": 3,
+   "summary": "NHTSA asks whether emergency braking systems should be able to hit pedestrians at low speeds Automotive News",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
   {
    "id": "e0abb4f3b192",
    "title": "When Signs Give the Orders: A Security Analysis of Tool Hijacking by Indirect Prompt Injection in Agentic Autonomous Driving",
@@ -23,6 +71,18 @@
    "category": "AV perception & AI",
    "heat": 3,
    "summary": "arXiv:2612.30118v1 Announce Type: cross Abstract: Monocular depth estimation (MDE) predicts scene depth from a single RGB image and is widely used in autonomous driving systems. However, MDE models are vulnerable to adversarial perturbations that induce erroneous depth predictions. Existing adversarial patch attacks typically place a patch on the target vehicle or on the nearby road surface to dri",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "d7b51fad0828",
+   "title": "Why Is My Car Insurance So Expensive in Nebraska - Naturally Savvy",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeWNZeU5RVlRWMDYxdmxsZjlycktld2Jka0FjTXVpSEhoR0xHU0U5anFzb3duVU1XNFRIYW9ZeDFsWmZoWTZLazRlOVpMazVWaHcyRS0wUktuNl9YNXh3UjJGTWJfdVRLQUxLM2hQdVl3N1VhdFV2UGRELTFmMFFkcndn?oc=5",
+   "source": "Naturally Savvy",
+   "published": "2026-12-21",
+   "category": "Threat reports",
+   "heat": 3,
+   "summary": "Why Is My Car Insurance So Expensive in Nebraska Naturally Savvy",
    "whyItMatters": "",
    "researchAngle": ""
   },
@@ -5174,6 +5234,11 @@
   "e0abb4f3b192",
   "9edc736ab498",
   "4b1248414c04",
-  "c9b27cf772be"
+  "c9b27cf772be",
+  "10ffa49ed226",
+  "2135a2604b5f",
+  "b89831e62db0",
+  "add3fcded0ac",
+  "d7b51fad0828"
  ]
 }
