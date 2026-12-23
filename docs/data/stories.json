@@ -1,7 +1,31 @@
 {
- "lastUpdated": "2026-12-22",
- "briefing": "5 new stories today. Top heat: “From Prompts to Payloads: The Evolution of LLM-Powered Offensive Cyber Operations” (3/10, AV perception & AI). Busiest topic: AV perception & AI (2).",
+ "lastUpdated": "2026-12-23",
+ "briefing": "2 new stories today. Top heat: “Routing Centralization and Censorship in IPFS” (3/10, AV perception & AI). Busiest topic: AV perception & AI (2).",
  "stories": [
+  {
+   "id": "2a7b1c99948c",
+   "title": "Routing Centralization and Censorship in IPFS",
+   "url": "https://arxiv.org/abs/2509.06626",
+   "source": "arXiv cs.CR",
+   "published": "2026-12-23",
+   "category": "AV perception & AI",
+   "heat": 3,
+   "summary": "arXiv:2509.06626v2 Announce Type: replace Abstract: The InterPlanetary File System (IPFS) promises decentralized storage, in which no single party can render content unavailable. However, most content providers have converged onto a few large public-cloud operators [Balduf et al., IMC'23 and Shi et al., WWW'25]. We show that this hosting concentration also collapses onto a few autonomous systems (",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "987f9fb07aee",
+   "title": "With 77% of Teslas in Korea Made in China... “Full Self-Driving (FSD) Exemptions Must Not Become Preferential Treatment” - 파이낸셜뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1mcmUyUHRsOS1VVlNmTEg4WFhqWmFVeWJJMVVaOC1MVEI3aXlxQ095ZmtQSG1QSVFZLVVUT3cwaDU1Y0ZSaUI4LWNSbHVzYlRaZEFGb1V1ZE4?oc=5",
+   "source": "파이낸셜뉴스",
+   "published": "2026-12-23",
+   "category": "AV perception & AI",
+   "heat": 3,
+   "summary": "With 77% of Teslas in Korea Made in China... “Full Self-Driving (FSD) Exemptions Must Not Become Preferential Treatment” 파이낸셜뉴스",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
   {
    "id": "10ffa49ed226",
    "title": "From Prompts to Payloads: The Evolution of LLM-Powered Offensive Cyber Operations",
@@ -5239,6 +5263,8 @@
   "2135a2604b5f",
   "b89831e62db0",
   "add3fcded0ac",
-  "d7b51fad0828"
+  "d7b51fad0828",
+  "2a7b1c99948c",
+  "987f9fb07aee"
  ]
 }
