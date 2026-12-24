@@ -1,7 +1,67 @@
 {
- "lastUpdated": "2026-12-23",
- "briefing": "2 new stories today. Top heat: “Routing Centralization and Censorship in IPFS” (3/10, AV perception & AI). Busiest topic: AV perception & AI (2).",
+ "lastUpdated": "2026-12-24",
+ "briefing": "7 new stories today. Top heat: “Hacking an ECU from a Kenworth T270 truck to enable new features: Tuning tricks - now for security updates! 🚛👨🏻‍🏭📟🛡️👾” (4/10, In-vehicle networks). Busiest topic: Threat reports (3).",
  "stories": [
+  {
+   "id": "5cfe1f691bdd",
+   "title": "PULSE: Real-Time Flagging of Patch-Induced Stop-Sign Misses in Autonomous Vehicles",
+   "url": "https://arxiv.org/abs/2612.37756",
+   "source": "arXiv cs.CR",
+   "published": "2026-12-24",
+   "category": "AV perception & AI",
+   "heat": 3,
+   "summary": "arXiv:2612.37756v1 Announce Type: new Abstract: Autonomous vehicles rely on camera-based object detectors to find stop signs, and a printed adversarial patch can hide a sign from the detector for long enough that the vehicle does not stop. Defenses that remove the patch are too slow to run on every frame of an embedded computer, so recent work runs them only when a low-cost trigger suspects an att",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "6f71d7dc8dc3",
+   "title": "Security Reference Architecture of a Quantum-Centric Supercomputing System",
+   "url": "https://arxiv.org/abs/2612.38593",
+   "source": "arXiv cs.CR",
+   "published": "2026-12-24",
+   "category": "AV perception & AI",
+   "heat": 3,
+   "summary": "arXiv:2612.38593v1 Announce Type: new Abstract: Quantum-centric supercomputing (QCSC) combines classical and quantum compute resources in scientific workflows in- creasingly shaped by autonomous agents and cross-organizational collaboration. Securing these workflows requires governing agent authority, preserving stakeholder restrictions on shared assets and assuring execution across computational ",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "f9039d958526",
+   "title": "Hyundai Secures U.S. Vehicle Security Patents - Businesskorea",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ZM2pSM2VYV2VlRFZFMGRGTXZuNUtEOERYcGpfSmhOanZDSVNyZVZKNG1USnNyWF9xVm51d0dadXpUMVM3MmoyYWRUM19fVlItVXpoQ181eXpyVmJoQ255RWJZREdnbEwzSEd2X1liUEZ0dnhF?oc=5",
+   "source": "Businesskorea",
+   "published": "2026-12-24",
+   "category": "Threat reports",
+   "heat": 3,
+   "summary": "Hyundai Secures U.S. Vehicle Security Patents Businesskorea",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "8d4e4108ac7a",
+   "title": "Automotive Immobilizer Market to Reach USD 5,003.63 Million - openPR.com",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONk5zeUR6VnF4bTFXOU1vbWY1UzhkOVhqX0l5SERkbVZGSWI1ZWxJbENkUlh3SV82NzBubE1Sc0hrN3pZbk9OWGhrY1hvWjhWYU5QSGN1YllUVU1faFZTS1dIOURNaUdlczcyRUFNR0gyM0ZtSUdBbEFQazFNYmQ1dG1TRS1qWjQydG9ZNWozNW1yUWNLSkRQVWM5dw?oc=5",
+   "source": "openPR.com",
+   "published": "2026-12-24",
+   "category": "Keyless & access",
+   "heat": 3,
+   "summary": "Automotive Immobilizer Market to Reach USD 5,003.63 Million openPR.com",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "3a40cecf761c",
+   "title": "Hacking an ECU from a Kenworth T270 truck to enable new features: Tuning tricks - now for security updates! 🚛👨🏻‍🏭📟🛡️👾",
+   "url": "https://it4sec.substack.com/p/hacking-an-ecu-from-a-kenworth-t270",
+   "source": "Eye on Cyber (Denis Laskov)",
+   "published": "2026-12-23",
+   "category": "In-vehicle networks",
+   "heat": 4,
+   "summary": "In their paper, security researchers Spencer Beer, Jake Jepson, Aleksey Nogin, and Jeremy Daily show how one can add functionality to embedded systems (especially ECUs) using firmware modifications, aka binary patching.",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
   {
    "id": "2a7b1c99948c",
    "title": "Routing Centralization and Censorship in IPFS",
@@ -23,6 +83,18 @@
    "category": "AV perception & AI",
    "heat": 3,
    "summary": "With 77% of Teslas in Korea Made in China... “Full Self-Driving (FSD) Exemptions Must Not Become Preferential Treatment” 파이낸셜뉴스",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "92647c019843",
+   "title": "The Year in Automotive: 2026 - Mexico Business News",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1iNGFFazlGR05zNFZnMXFpZ1A3OFc1SXFUTjVUUXNmZVBLZnhNcXZSWk5OYTdxazQ3Tk51d1ZVWXpsWTl1RFZnd3FnNGN6cGhKVEhaNUlrSVFDMG1mZDE2SURCMFNKNGV1WExKbEFVamxjdw?oc=5",
+   "source": "Mexico Business News",
+   "published": "2026-12-23",
+   "category": "Threat reports",
+   "heat": 3,
+   "summary": "The Year in Automotive: 2026 Mexico Business News",
    "whyItMatters": "",
    "researchAngle": ""
   },
@@ -71,6 +143,18 @@
    "category": "Policy & regulation",
    "heat": 3,
    "summary": "NHTSA asks whether emergency braking systems should be able to hit pedestrians at low speeds Automotive News",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "cd843ee35232",
+   "title": "Young panther who lost leg in vehicle strike is now recovering at zoo - Howl.link",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBKQklBODFWNVpaZkNCS0xtV0NmMGdDbkp6VW81ajYydk9ZR1M1WERLWTRXWS1YQ2VTX25B?oc=5",
+   "source": "Howl.link",
+   "published": "2026-12-22",
+   "category": "Threat reports",
+   "heat": 3,
+   "summary": "Young panther who lost leg in vehicle strike is now recovering at zoo Howl.link",
    "whyItMatters": "",
    "researchAngle": ""
   },
@@ -5265,6 +5349,13 @@
   "add3fcded0ac",
   "d7b51fad0828",
   "2a7b1c99948c",
-  "987f9fb07aee"
+  "987f9fb07aee",
+  "3a40cecf761c",
+  "5cfe1f691bdd",
+  "6f71d7dc8dc3",
+  "f9039d958526",
+  "8d4e4108ac7a",
+  "92647c019843",
+  "cd843ee35232"
  ]
 }
