@@ -1,7 +1,31 @@
 {
- "lastUpdated": "2026-12-24",
- "briefing": "7 new stories today. Top heat: “Hacking an ECU from a Kenworth T270 truck to enable new features: Tuning tricks - now for security updates! 🚛👨🏻‍🏭📟🛡️👾” (4/10, In-vehicle networks). Busiest topic: Threat reports (3).",
+ "lastUpdated": "2026-12-25",
+ "briefing": "2 new stories today. Top heat: “From Security to Safety: Towards Non-Adversarial Risks of AI Agents” (3/10, AV perception & AI).",
  "stories": [
+  {
+   "id": "99865572612d",
+   "title": "From Security to Safety: Towards Non-Adversarial Risks of AI Agents",
+   "url": "https://arxiv.org/abs/2612.40619",
+   "source": "arXiv cs.CR",
+   "published": "2026-12-25",
+   "category": "AV perception & AI",
+   "heat": 3,
+   "summary": "arXiv:2612.40619v1 Announce Type: cross Abstract: As AI agents increasingly enter production workflows and take autonomous actions, ensuring their safe and reliable operation becomes critical for real-world deployment. While existing research has extensively studied adversarial threats in Agent Security, Agent Safety risks arising in non-adversarial settings remain insufficiently clarified and exp",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "71f50829f7f3",
+   "title": "Hyundai Motor stock secures U.S. vehicle security patents - AD HOC NEWS",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQjdfMW9ZaVdjN3I0OFZlc0g3UGtHZFJic1pWRDFYRERSUjZHQjdiSkhFbVl3WkFmY3BCRE1BdlpCdTExRWlrd2duQUduMGhfWkc5eTBnQU1EZHYtb3F0NE1XSE1EZ3drM3JWZmZCaE1kZWdpUWEyQ2xQT0FtcHRHRTJqRFpseVkxZ21FMDhOSlRua01DaE9wTEp6WXNqQ0VZVHFMa3UteFJlNkpBdnd6cEtJYnNJZw?oc=5",
+   "source": "AD HOC NEWS",
+   "published": "2026-12-25",
+   "category": "Threat reports",
+   "heat": 3,
+   "summary": "Hyundai Motor stock secures U.S. vehicle security patents AD HOC NEWS",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
   {
    "id": "5cfe1f691bdd",
    "title": "PULSE: Real-Time Flagging of Patch-Induced Stop-Sign Misses in Autonomous Vehicles",
@@ -5356,6 +5380,8 @@
   "f9039d958526",
   "8d4e4108ac7a",
   "92647c019843",
-  "cd843ee35232"
+  "cd843ee35232",
+  "99865572612d",
+  "71f50829f7f3"
  ]
 }
