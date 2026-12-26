@@ -1,6 +1,6 @@
 {
- "lastUpdated": "2026-12-25",
- "briefing": "2 new stories today. Top heat: “From Security to Safety: Towards Non-Adversarial Risks of AI Agents” (3/10, AV perception & AI).",
+ "lastUpdated": "2026-12-26",
+ "briefing": "1 new story today. Top heat: “YouTube now works on more Android Auto cars with this simple trick - The News International” (3/10, Infotainment).",
  "stories": [
   {
    "id": "99865572612d",
@@ -23,6 +23,18 @@
    "category": "Threat reports",
    "heat": 3,
    "summary": "Hyundai Motor stock secures U.S. vehicle security patents AD HOC NEWS",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "8e37c261348f",
+   "title": "YouTube now works on more Android Auto cars with this simple trick - The News International",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRENlLXpNdFktTzB3NGpUUTgxVmM2Z2xkNk5oVkJDb2JZa3M0V3hCeEo5NFphQURtOENxTEE0R1FIVFZLbXBRd1pvUGF1U1NLbVJJOGkzakc4azByU2ZjaVAwdEFMcGtiZE1ZWURsLURDYUduVEtsdVJjOXdKWHlWeU0tcWdnVkVkZTZ0Mnk0MThNbVlXQW9LblRTZlZGaFY4LXRTSUhfc1VTbGFM0gGoAUFVX3lxTE42T294azY5VW5DWUEzOTgybnZMWWNUZkZGdEpQUkFQcVFrSS1OMjNfSkZ0QVB3R2oyTUszZ1BFcjZsWENKSnAySVR1dnB3SmtQVjNUYk1wUkpBZURCTDZhQlhnZTN4WUphekhQNEtqTHpJQzdQTHhEREZRLTFhTUJtZ3ZPRTE3NVliYnpmN0RaZzYyV2ZFVnpTcHdGeWxBX3Z5d1VuQXU1cg?oc=5",
+   "source": "The News International",
+   "published": "2026-12-25",
+   "category": "Infotainment",
+   "heat": 3,
+   "summary": "YouTube now works on more Android Auto cars with this simple trick The News International",
    "whyItMatters": "",
    "researchAngle": ""
   },
@@ -5382,6 +5394,7 @@
   "92647c019843",
   "cd843ee35232",
   "99865572612d",
-  "71f50829f7f3"
+  "71f50829f7f3",
+  "8e37c261348f"
  ]
 }
