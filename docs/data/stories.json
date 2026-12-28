@@ -1,7 +1,19 @@
 {
- "lastUpdated": "2026-12-27",
- "briefing": "No new stories today. Below are the latest from previous days.",
+ "lastUpdated": "2026-12-28",
+ "briefing": "1 new story today. Top heat: “HackersEra Warns Automakers on Existing Vehicles: Upgrade E/E Architecture and ECUs Now or Risk Losing Market Access After 2029 - Big News Network.com” (3/10, Threat reports).",
  "stories": [
+  {
+   "id": "46cf94e643f8",
+   "title": "HackersEra Warns Automakers on Existing Vehicles: Upgrade E/E Architecture and ECUs Now or Risk Losing Market Access After 2029 - Big News Network.com",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQVVd3eEJkbHZSZFB5RXFNN1B2ejY4bDl4Rmw0dndzaVZGVlRoXy1ad2p2eC1DejZCSUJvVl94aEpIOF9fR1dFUVR5dzR1TmpUamxuUzduN0RRTFU0YXRXXzQyLVF4LXo0Y29SZnB2TEhiOXZLb2tmMlFMUTE1ZmRjejEta2lyWTlMVVloeWVwOGpBQlpvX05wOVhyUjFHUWdMRTZvQ2V2dXZvNTVtMzNEOVhRMjE4VjE0cDNLejhXMi14Z2FJWENkbzQyRFZfU1p2ejBKUUFhUEIyRkZqTHRxS1BnRTZPRTlFNDZHRkNRSDEtdC1mMmloakdnOExUM0t6?oc=5",
+   "source": "Big News Network.com",
+   "published": "2026-12-28",
+   "category": "Threat reports",
+   "heat": 3,
+   "summary": "HackersEra Warns Automakers on Existing Vehicles: Upgrade E/E Architecture and ECUs Now or Risk Losing Market Access After 2029 Big News Network.com",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
   {
    "id": "99865572612d",
    "title": "From Security to Safety: Towards Non-Adversarial Risks of AI Agents",
@@ -5395,6 +5407,7 @@
   "cd843ee35232",
   "99865572612d",
   "71f50829f7f3",
-  "8e37c261348f"
+  "8e37c261348f",
+  "46cf94e643f8"
  ]
 }
