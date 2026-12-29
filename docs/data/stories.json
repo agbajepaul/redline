@@ -1,7 +1,43 @@
 {
- "lastUpdated": "2026-12-28",
- "briefing": "1 new story today. Top heat: “HackersEra Warns Automakers on Existing Vehicles: Upgrade E/E Architecture and ECUs Now or Risk Losing Market Access After 2029 - Big News Network.com” (3/10, Threat reports).",
+ "lastUpdated": "2026-12-29",
+ "briefing": "4 new stories today. Top heat: “AgentTreadmill: Scalable and Sustained Network Deception Against AI Agents” (3/10, AV perception & AI). Busiest topic: AV perception & AI (2).",
  "stories": [
+  {
+   "id": "9c0b03089529",
+   "title": "AgentTreadmill: Scalable and Sustained Network Deception Against AI Agents",
+   "url": "https://arxiv.org/abs/2612.41517",
+   "source": "arXiv cs.CR",
+   "published": "2026-12-29",
+   "category": "AV perception & AI",
+   "heat": 3,
+   "summary": "arXiv:2612.41517v1 Announce Type: new Abstract: Autonomous penetration-testing agents have shifted cyberattacks from human-guided workflows to near machine-speed campaigns. Powered by LLMs and tool-use harnesses, these agents probe, exploit, and move laterally around the clock across parallel workers at low marginal cost, while human defenders remain bound to slow, manual response. This creates a ",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "266e8a25a9f1",
+   "title": "Business Context Inference for Autonomous Cyber Defense",
+   "url": "https://arxiv.org/abs/2612.43714",
+   "source": "arXiv cs.CR",
+   "published": "2026-12-29",
+   "category": "AV perception & AI",
+   "heat": 3,
+   "summary": "arXiv:2612.43714v1 Announce Type: new Abstract: Autonomous cyber defense, in which systems assess and respond to threats with little human intervention, is now an explicit goal in enterprise security. Yet its challenge goes beyond speed and is rooted in an asymmetry: an attacker can afford trial and error until an attempt succeeds, while every defensive action carries a potential business cost. Au",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "21401e7fccd8",
+   "title": "HackersEra Warns Automakers on Existing Vehicles: Upgrade E/E Architecture and ECUs Now or Risk Losing Market Access After 2029 - PNN Digital",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPTEdLWlNmNGNCWjNuR05YaTcyWGU5amswaEtKdS1jMGJ1Y2c2Mk5FMDVVd21vRXp3REZVcWpkUmtDV1BRM0ZRUmV4QU9vaVFXSE4tblR1Yko3TUNzX0J6Z1A0SXN1UXl1NHkwa0l5Q3hWMnYySjJ3dnFqUUQ4dTZEbDZ5REl4Y1RrUzM0YjVwWlZtQ0pWVEdxakVfWmZhaW05V0dwSmkydjh0M2ZPNmUzN0w3UXZxRjl2QWRYY09FNXVRMEM4YnN3VXJfRnBSLVkzc2NSeER5S21JenZ1MmF1YkNnc2VUbDFZSFg2Q1JtUTBxWVE?oc=5",
+   "source": "PNN Digital",
+   "published": "2026-12-29",
+   "category": "Threat reports",
+   "heat": 3,
+   "summary": "HackersEra Warns Automakers on Existing Vehicles: Upgrade E/E Architecture and ECUs Now or Risk Losing Market Access After 2029 PNN Digital",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
   {
    "id": "46cf94e643f8",
    "title": "HackersEra Warns Automakers on Existing Vehicles: Upgrade E/E Architecture and ECUs Now or Risk Losing Market Access After 2029 - Big News Network.com",
@@ -11,6 +47,18 @@
    "category": "Threat reports",
    "heat": 3,
    "summary": "HackersEra Warns Automakers on Existing Vehicles: Upgrade E/E Architecture and ECUs Now or Risk Losing Market Access After 2029 Big News Network.com",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "55027ee3a75c",
+   "title": "Automakers Urged to Upgrade Vehicle Architecture and ECUs Before 2029 - Lokmat Times",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdGpsWXlsN212V0pvWE1DVk1XXzFhQlgzWEVqSTdJNEpnQXFiMGFFRDlyYi0tV2s5OUFvN1JVQTZSQjhheW13Q3lUZFJjYUVfclQ0elJRa0g5dnFqcXJyd01OSkZpRFlOa3RMUXhobmxPek9WYkhTX0ZGdUNpYjBPQnZzNFIyRERzbVJTZ2J6aTU1VThHd3hHeGNrXzdlTVNEdnNadkg5WVJzN3lBeVBmc0YzM3ZmdVXSAbwBQVVfeXFMTVBaZnpwaHE4UFFZLWZISnlOZ2loVFpCTU5JVHhUWVVSWnVQbWZfeHdYUllHdFJHZ1BrUDladGdKR2VsM1ZBR2xxNDFvbnJjSXdkaFpCWmt1enVoZFgteGlNTDNrcENkM1IyQU1HYUdINjJPUndmTEl3aS1ESEpRWEQ4YnJiZktveHVpTGdsWE8xdXdlV3lJSl94cDY2X3p6Z29vN3l1c09UQUZqRE5RZUk1Sl9rLVlnRTJJX1A?oc=5",
+   "source": "Lokmat Times",
+   "published": "2026-12-28",
+   "category": "Threat reports",
+   "heat": 3,
+   "summary": "Automakers Urged to Upgrade Vehicle Architecture and ECUs Before 2029 Lokmat Times",
    "whyItMatters": "",
    "researchAngle": ""
   },
@@ -5408,6 +5456,10 @@
   "99865572612d",
   "71f50829f7f3",
   "8e37c261348f",
-  "46cf94e643f8"
+  "46cf94e643f8",
+  "9c0b03089529",
+  "266e8a25a9f1",
+  "55027ee3a75c",
+  "21401e7fccd8"
  ]
 }
