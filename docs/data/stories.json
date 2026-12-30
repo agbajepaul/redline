@@ -1,7 +1,103 @@
 {
- "lastUpdated": "2026-12-29",
- "briefing": "4 new stories today. Top heat: “AgentTreadmill: Scalable and Sustained Network Deception Against AI Agents” (3/10, AV perception & AI). Busiest topic: AV perception & AI (2).",
+ "lastUpdated": "2026-12-30",
+ "briefing": "10 new stories today. Top heat: “Dynamic Identifier Reconfiguration for Automotive CAN Cybersecurity: A Reproducible Evaluation of Synchronization Reliability” (3/10, Threat reports). Busiest topic: Threat reports (4).",
  "stories": [
+  {
+   "id": "6873a2620683",
+   "title": "Dynamic Identifier Reconfiguration for Automotive CAN Cybersecurity: A Reproducible Evaluation of Synchronization Reliability",
+   "url": "https://arxiv.org/abs/2612.45559",
+   "source": "arXiv cs.CR",
+   "published": "2026-12-30",
+   "category": "Threat reports",
+   "heat": 3,
+   "summary": "arXiv:2612.45559v1 Announce Type: new Abstract: Dynamic message-identifier reconfiguration is a potential moving-target defense for automotive Controller Area Networks (CAN), but inconsistent activation across electronic control units (ECUs) can undermine availability and the intended security benefit. This paper evaluates three coordination strategies abstracted from a public patent on remote-tra",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "e7d02905a228",
+   "title": "Anonymous Authorization and Multilevel Delegation for Autonomous Agents",
+   "url": "https://arxiv.org/abs/2612.46407",
+   "source": "arXiv cs.CR",
+   "published": "2026-12-30",
+   "category": "AV perception & AI",
+   "heat": 3,
+   "summary": "arXiv:2612.46407v1 Announce Type: new Abstract: When delegating tasks, autonomous agents must grant only permissions they hold and conserve a shared budget across branches. To protect privacy, an independent service must validate the prior grant, check each delegation's scope and budget allocation, and bind the verified attributes to new grants without learning balances or permissions. AnonDel sup",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "be8cd0589359",
+   "title": "LiaisonAgent: An Multi-Agent Framework for Autonomous Risk Investigation and Governance",
+   "url": "https://arxiv.org/abs/2603.00200",
+   "source": "arXiv cs.CR",
+   "published": "2026-12-30",
+   "category": "AV perception & AI",
+   "heat": 3,
+   "summary": "arXiv:2603.00200v2 Announce Type: replace Abstract: The rapid evolution of sophisticated cyberattacks has strained modern Security Operations Centers (SOC), which traditionally rely on rule-based or signature-driven detection systems. These legacy frameworks often generate high volumes of technical alerts that lack organizational context, leading to analyst fatigue and delayed incident responses. ",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "e9f7c51e5a59",
+   "title": "No Attack Required: Semantic Fuzzing for Specification Violations in Agent Skills",
+   "url": "https://arxiv.org/abs/2605.13044",
+   "source": "arXiv cs.CR",
+   "published": "2026-12-30",
+   "category": "AV perception & AI",
+   "heat": 3,
+   "summary": "arXiv:2605.13044v2 Announce Type: replace Abstract: LLM-powered agents can silently delete documents, leak credentials, or transfer funds on a routine user request, not because the agent was attacked, but because the skill it invoked broke its own declared safety rules. We call these specification violations: benign inputs cause a skill to breach the natural-language guardrails in its own specific",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "1fe0a5a70eb0",
+   "title": "Trident : How to Break Deep Reinforcement Learning Cyber Defenses (Agentic)",
+   "url": "https://arxiv.org/abs/2608.04317",
+   "source": "arXiv cs.CR",
+   "published": "2026-12-30",
+   "category": "AV perception & AI",
+   "heat": 3,
+   "summary": "arXiv:2608.04317v3 Announce Type: replace Abstract: Autonomous cyber defense systems based on Deep Reinforcement Learning (DRL) have attracted significant research attention, yet remain evaluated almost exclusively against static, heuristic red agents, leaving their robustness against adaptive threats critically understudied. Meanwhile, recent advances in Reinforcement Learning with Verifiable Rew",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "da299a14d92e",
+   "title": "Cyberattacking a car could mean 10 years in prison — and owners aren't exempt - 헤럴드경제",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBCUnM4UHNwdHR2cE13aWgxdzlFZkt5SG1UQldjWk1Fd1hsa0wycEg1LVNuUEgwMGxPcHBoc05BN0pOMVNqLUdHZ2xqT2hHV3JXSExxUUNHcw?oc=5",
+   "source": "헤럴드경제",
+   "published": "2026-12-30",
+   "category": "Threat reports",
+   "heat": 3,
+   "summary": "Cyberattacking a car could mean 10 years in prison — and owners aren't exempt 헤럴드경제",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "9483f1770149",
+   "title": "Houston Heights SUVs Vanish in Two Keyless Thefts Days Before Christmas - Hoodline",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVU94eWp6ZGVjYmNYRm5MQkh0WGRkWGl2NkJPdXZ2SV9WQl9LYlU1SWdjajFPbGwtdV83TmFfc0phMUltb29xRTZDZ19sRF8tTGhfNVgzbFZFYVZqRUhVNmlOaGtEVVNzbnFGbUJQMW1ZM2phRjFPdE5VeUdHQlctQ3FYVzh2Y2FNZ0lET3Z6TDBKazI5N25FTzBFWXhlOEstTktZ?oc=5",
+   "source": "Hoodline",
+   "published": "2026-12-30",
+   "category": "Keyless & access",
+   "heat": 3,
+   "summary": "Houston Heights SUVs Vanish in Two Keyless Thefts Days Before Christmas Hoodline",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "ebcd60974e94",
+   "title": "Ukraine’s Ratel ground drones get autopilot enabling autonomous navigation without GPS - The New Voice of Ukraine",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdG01V0Vaamd0bWFJMXVYbzZzR0xGMEZBUXdHN0NOanFjdzFaLUxyY2VlcElFVTZsUGd5SUgzR0szMnZWYXpBOGx3VDVlOGg3amFYNVNOMThWM0doWlZuZFYwcmhFZ19mbm1mYWc2c2NyeEFfVGkwUDZYWUNlZVgtcEJKNWljZDhYblVYVlJRRUZZWEpxbjlud3BYU1gtWDBlU0F6Tk930gGiAUFVX3lxTE1fenI2RXlXUnA1bEh5MXMxZ0Q2ajBaSDhQSnVFWEVWdkotUUFDdlYxVHVoWDJCMGFZeURuNzNwcncyY3oxQVVvN0tRREk0UXFJUkoyVW1zV3JHUVNNU21kTTZRUnVfM0lMbHJ0VU1IQlo3MnFOWE9CcEVXbnBzMnhvbktfSkZJSXBIa0UyaEJVdWtkSV9aQ2pKX2Z5UTRDX2xtUQ?oc=5",
+   "source": "The New Voice of Ukraine",
+   "published": "2026-12-30",
+   "category": "Cellular & radio",
+   "heat": 3,
+   "summary": "Ukraine’s Ratel ground drones get autopilot enabling autonomous navigation without GPS The New Voice of Ukraine",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
   {
    "id": "9c0b03089529",
    "title": "AgentTreadmill: Scalable and Sustained Network Deception Against AI Agents",
@@ -35,6 +131,30 @@
    "category": "Threat reports",
    "heat": 3,
    "summary": "HackersEra Warns Automakers on Existing Vehicles: Upgrade E/E Architecture and ECUs Now or Risk Losing Market Access After 2029 PNN Digital",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "8afd1485ea69",
+   "title": "HackersEra Warns Automakers on Existing Vehicles: Upgrade E/E Architecture and ECUs Now or Risk Losing Market Access After 2029 - TheWire.in",
+   "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNNzRmUTBKYU5HTlVHaVRRdkZZZnNEN3dPLTUyb2hXOWZPYzFqVE5TWi1MV2pTcVBTdVBPSnMxcEhUUzhld2FWdmY4clEzVlNxaVJpLTFsWHU5b2txYVoxSnVzSENHZXpYMFNoYnJGRUNyLV9helVCVGJCVkNLLUlGT1Y4Ynk0dmtrWGR5Q0RMN1NQWnpYR1NEWlY0UHBUeVlMVDBFRVZ1SUVOdGpKRVZxVDlkZUhxZGhyRlZIMjBaUGh5bjBucGF0S18tZEUtd0psS1FUTERZTEJUXzBMMmJkWTg1bGNneHFVVkdhbVZ2QmR1RTUxV2hsbXJiQlF6ZzNmcVZiSGtTc3kxanVQakNnYXVGV2FKeVRN0gGYAkFVX3lxTE03NGZRMEphTkdOVUdpVFF2Rllmc0Q3d08tNTJvaFc5Zk9jMWpUTlNaLUxXalNxUFN1UE9KczFwSFRTOGV3YVZ2ZjhyUTNWU3FpUmktMWxYdTlva3FhWjFKdXNIQ0dlelgwU2hickZFQ3ItX2F6VUJUYkJWQ0stSUZPVjhieTR2a2tYZHlDREw3U1BaelhHU0RaVjRQcFR5WUxUMEVFVnVJRU50akpFVnFUOWRlSHFkaHJGVkgyMFpQaHluMG5wYXRLXy1kRS13SmxLUVRMRFlMQlRfMEwyYmRZODVsY2d4cVVWR2FtVnZCZHVFNTFXaGxtcmJCUXpnM2ZxVmJIa1NzeTFqdVBqQ2dhdUZXYUp5VE0?oc=5",
+   "source": "TheWire.in",
+   "published": "2026-12-29",
+   "category": "Threat reports",
+   "heat": 3,
+   "summary": "HackersEra Warns Automakers on Existing Vehicles: Upgrade E/E Architecture and ECUs Now or Risk Losing Market Access After 2029 TheWire.in",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "5279de76f48a",
+   "title": "AUTOCRYPT to Unveil Automotive PQC Migration Roadmap - THE ELEC, Korea Electronics Industry Media",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9tSjRjaXpYSXBJbVJOMlIxR2tyQVFRMkR3QU4zTUZGRl93SlVwc2pFc3NvYXl3UEE5cUF6MENzdUJtVGJMakRRWmJSamJyZjlUWEhQVG1XTEZRWkF1MmhZTndHVmpERFE?oc=5",
+   "source": "THE ELEC, Korea Electronics Industry Media",
+   "published": "2026-12-29",
+   "category": "Threat reports",
+   "heat": 3,
+   "summary": "AUTOCRYPT to Unveil Automotive PQC Migration Roadmap THE ELEC, Korea Electronics Industry Media",
    "whyItMatters": "",
    "researchAngle": ""
   },
@@ -5460,6 +5580,16 @@
   "9c0b03089529",
   "266e8a25a9f1",
   "55027ee3a75c",
-  "21401e7fccd8"
+  "21401e7fccd8",
+  "6873a2620683",
+  "e7d02905a228",
+  "be8cd0589359",
+  "e9f7c51e5a59",
+  "1fe0a5a70eb0",
+  "da299a14d92e",
+  "8afd1485ea69",
+  "9483f1770149",
+  "5279de76f48a",
+  "ebcd60974e94"
  ]
 }
