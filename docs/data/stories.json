@@ -1,7 +1,79 @@
 {
- "lastUpdated": "2026-12-30",
- "briefing": "10 new stories today. Top heat: “Dynamic Identifier Reconfiguration for Automotive CAN Cybersecurity: A Reproducible Evaluation of Synchronization Reliability” (3/10, Threat reports). Busiest topic: Threat reports (4).",
+ "lastUpdated": "2026-12-31",
+ "briefing": "7 new stories today. Top heat: “DefCode: Defensive Decoy Code Injections Against Autonomous Binary Exploitation Systems” (3/10, AV perception & AI). Busiest topic: AV perception & AI (3).",
  "stories": [
+  {
+   "id": "17b5ad1d4c81",
+   "title": "DefCode: Defensive Decoy Code Injections Against Autonomous Binary Exploitation Systems",
+   "url": "https://arxiv.org/abs/2612.47482",
+   "source": "arXiv cs.CR",
+   "published": "2026-12-31",
+   "category": "AV perception & AI",
+   "heat": 3,
+   "summary": "arXiv:2612.47482v1 Announce Type: new Abstract: Multi-agent AI systems (MAS) are rapidly becoming capable of end-to-end vulnerability discovery and exploit synthesis at scale. This has created an asymmetry in binary exploitation that puts defenders at a significant disadvantage. To counter MAS-enabled autonomous binary exploitation, we propose DefCode, a defensive strategy that injects carefully c",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "093e6ffc9e08",
+   "title": "CryptoArena: Benchmarking Autonomous Cryptographic Engineering and Analysis for LLM Coding Agents",
+   "url": "https://arxiv.org/abs/2612.47960",
+   "source": "arXiv cs.CR",
+   "published": "2026-12-31",
+   "category": "AV perception & AI",
+   "heat": 3,
+   "summary": "arXiv:2612.47960v1 Announce Type: new Abstract: LLM coding agents have made rapid progress on general software engineering, yet their ability to autonomously write reliable cryptographic code remains under-evaluated. Unlike ordinary software, a single subtle oversight in a cryptographic implementation can invalidate security guarantees even when every functional test passes. Existing benchmarks mo",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "27d19a36d8dc",
+   "title": "Separating Detection and Dissemination Agents for V2X Misbehavior Alerts Without a Roadside Unit",
+   "url": "https://arxiv.org/abs/2612.48833",
+   "source": "arXiv cs.CR",
+   "published": "2026-12-31",
+   "category": "Cellular & radio",
+   "heat": 3,
+   "summary": "arXiv:2612.48833v1 Announce Type: new Abstract: When no roadside unit is in reach, connected vehicles that detect misbehavior have to warn each other directly over V2V, and each receiver must decide whether to relay the warning. An in-vehicle design can give detection and forwarding to one integrated agent or to two separate agents, and the choice determines what the forwarding decision can see. T",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "520238b56c34",
+   "title": "FlashRT: Towards Computationally and Memory-Efficient Red-Teaming for Prompt Injection and Knowledge Corruption",
+   "url": "https://arxiv.org/abs/2604.28157",
+   "source": "arXiv cs.CR",
+   "published": "2026-12-31",
+   "category": "AV perception & AI",
+   "heat": 3,
+   "summary": "arXiv:2604.28157v2 Announce Type: replace Abstract: Long-context large language models (LLMs)--for example, Gemini-3.1-Pro and Qwen-3.5--are widely used to empower many real-world applications, such as retrieval-augmented generation, autonomous agents, and AI assistants. However, security remains a major concern for their widespread deployment, with threats such as prompt injection and knowledge c",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "8d4116f5cc23",
+   "title": "Connected Vehicle Stocks After The US Ban On Chinese Cars - Simply Wall St",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSEw0SlhaRXpMQlpZVDNEbFNKQXNZR1JFZi1QZEZ2cnY1RkxRSzVYTzE5YmhwNG1jOG5XUlpDbXVqRG50VlM3ZHpPdDBnM3UwbmpIRGlDbUFxU1Q3VXVMTUgxbjJpbDRNNm1MWFU2VzhJb2I1Z3VrT3FMbWdEQ3hqak5rOC1xWkFPZXFubF9WdFo4VTdqM280ZGd6S0xuTVAyWWstYXYwbWFKaHJ6YUdfVnZDUXdhV3RZOGVBWHhjQkVQZ9IBxwFBVV95cUxQVE84eVR5dUJ1dFNCY2Q3QVNkRi11aEppTzZKRF8zb01DVk9Ta0gxbk94WFRBX3d5MGJIb0ROS2VWTmVkZFR0ME11QkNZM296dTFrOW1FbmhVZjhPMm9BYWhpeHZJRXgwN2hoRUcwYTZsVjVfTDVZQklyRE5PZGhNZ19WQWNtaGJhMVJ4Xy0wXzU2d1NOeHY5V2ZMck1xUFRtS3Y3SnZHOXIzOUtxWkVVLURUTktfZXVrcXhlRnpKRkFzc3luaTk4?oc=5",
+   "source": "Simply Wall St",
+   "published": "2026-12-31",
+   "category": "Threat reports",
+   "heat": 3,
+   "summary": "Connected Vehicle Stocks After The US Ban On Chinese Cars Simply Wall St",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "d402b3c68be1",
+   "title": "Bluetooth and Modern Cars: 6 Steps to Protect Your Car from Hacking - سعودي اوتو",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBNX2VrcW4xcHE5d2ZnQUhhQXludmRDZm9TVFYzYUhDMnFBVWNHSmJhMlEwQjh1ZTl3cWUyWU9YNW45d01ULTRNWE96QXY1OURXRnpYYVpCZmpLbDJRVmpHMHUtRGRIaGJN?oc=5",
+   "source": "سعودي اوتو",
+   "published": "2026-12-31",
+   "category": "Infotainment",
+   "heat": 3,
+   "summary": "Bluetooth and Modern Cars: 6 Steps to Protect Your Car from Hacking سعودي اوتو",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
   {
    "id": "6873a2620683",
    "title": "Dynamic Identifier Reconfiguration for Automotive CAN Cybersecurity: A Reproducible Evaluation of Synchronization Reliability",
@@ -155,6 +227,18 @@
    "category": "Threat reports",
    "heat": 3,
    "summary": "AUTOCRYPT to Unveil Automotive PQC Migration Roadmap THE ELEC, Korea Electronics Industry Media",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "3c19065a1d4b",
+   "title": "HackersEra Warns Automakers on Existing Vehicles: Upgrade E/E Architecture and ECUs Now or Risk Losing Market Access After 2029 - Dailyhunt",
+   "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPcHJOUkJXY1RmaWt5bjFpQThGUzhxWWRjSTBRa18za0w2bWdlYlV0SDZ6eExjRGxEcmxiQzAwc25XaXJZa0xWeUZwWlUtZGRGcEFIM2JhX2FvbFF2V1BITlJQS2ktVWZwM2JCN25nZFQtd2tHZE1za3d1SkVqNnlvVXdwaENUMHNuZEZxZHB3OUthUUY5aE5KZmIzcm5kb3ZmdllDRzNSZU83NHkwa1VHMnRvOTI2Y3paNFpPelFpU0pYMXNrVEdSZ0M1U3h2cjJlb0ZUckFmd2lNUW9INS1VV3ZjSWdrQndKa0djTUQ1Z0tRb2dpeC1MUUVFVUttX2ltMU9qcEwxaTlvR2pnblYtVG9KREstVmpSODNUSUlscTdEeDF0R0F1b3drWHNYNXBJeXQ2UTFncXdvSV9C?oc=5",
+   "source": "Dailyhunt",
+   "published": "2026-12-29",
+   "category": "Threat reports",
+   "heat": 3,
+   "summary": "HackersEra Warns Automakers on Existing Vehicles: Upgrade E/E Architecture and ECUs Now or Risk Losing Market Access After 2029 Dailyhunt",
    "whyItMatters": "",
    "researchAngle": ""
   },
@@ -5590,6 +5674,13 @@
   "8afd1485ea69",
   "9483f1770149",
   "5279de76f48a",
-  "ebcd60974e94"
+  "ebcd60974e94",
+  "17b5ad1d4c81",
+  "093e6ffc9e08",
+  "27d19a36d8dc",
+  "520238b56c34",
+  "8d4116f5cc23",
+  "3c19065a1d4b",
+  "d402b3c68be1"
  ]
 }
