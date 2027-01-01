@@ -1,7 +1,91 @@
 {
- "lastUpdated": "2026-12-31",
- "briefing": "7 new stories today. Top heat: “DefCode: Defensive Decoy Code Injections Against Autonomous Binary Exploitation Systems” (3/10, AV perception & AI). Busiest topic: AV perception & AI (3).",
+ "lastUpdated": "2027-01-01",
+ "briefing": "7 new stories today. Top heat: “Privacy-Preserving Control of Vehicle Platoon Target State Using Encryption and Information Separation” (5/10, Cellular & radio). Busiest topic: AV perception & AI (3).",
  "stories": [
+  {
+   "id": "7ba9de7cd577",
+   "title": "Privacy-Preserving Control of Vehicle Platoon Target State Using Encryption and Information Separation",
+   "url": "https://arxiv.org/abs/2612.49596",
+   "source": "arXiv cs.CR",
+   "published": "2027-01-01",
+   "category": "Cellular & radio",
+   "heat": 5,
+   "summary": "arXiv:2612.49596v1 Announce Type: cross Abstract: In vehicle platoon control, cybersecurity measures are becoming increasingly important. In an intelligent transportation system (ITS) based on vehicle-to-everything (V2X) communication, an attacker may estimate vehicle states by eavesdropping on communication between the infrastructure and the platoon or on vehicle-to-vehicle (V2V) communication wi",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "7f64134d44b3",
+   "title": "Autonomous Cyber Defense in Connected Vehicles: A Multi-Agent Approach to V2X Security",
+   "url": "https://arxiv.org/abs/2608.19135",
+   "source": "arXiv cs.CR",
+   "published": "2027-01-01",
+   "category": "Cellular & radio",
+   "heat": 5,
+   "summary": "arXiv:2608.19135v2 Announce Type: replace Abstract: Connected vehicles broadcast Basic Safety Messages up to ten times per second, and a compromised vehicle with valid credentials can sign false ones. Automated driving systems combine these messages with radar, camera, and lidar data, so a single false message should not cause emergency braking. False messages can still distort the fused picture o",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "7eb745acd846",
+   "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+   "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+   "source": "The Hacker News",
+   "published": "2027-01-01",
+   "category": "AV perception & AI",
+   "heat": 3,
+   "summary": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual and quarterly penetration tests can no longer keep up with the pace of new application updates and releases, infrastructure changes, and",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "90eb99858eda",
+   "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+   "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+   "source": "The Hacker News",
+   "published": "2027-01-01",
+   "category": "AV perception & AI",
+   "heat": 3,
+   "summary": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push malicious code into nuclei-templates. The cybersecurity company blamed the incident on an internal red team exercise and",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "a9de078b9b95",
+   "title": "Safety $\\times$ Security: AgentS$^2$Range for Evaluating Long-Horizon Cyber Attacks on Agent-based Systems",
+   "url": "https://arxiv.org/abs/2612.50228",
+   "source": "arXiv cs.CR",
+   "published": "2027-01-01",
+   "category": "AV perception & AI",
+   "heat": 3,
+   "summary": "arXiv:2612.50228v1 Announce Type: new Abstract: The integration of AI agents into information systems introduces attack surfaces where agent safety failures and software vulnerabilities can interact across system components. Existing benchmarks largely evaluate these risks in isolation, leaving their interactions in end-to-end business workflows underexplored. We introduce AgentS$^2$Range, a bench",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "4cb52c09af10",
+   "title": "VicOne and Ottawa Infotainment Announce Strategic Collaboration to Advance Embedded Cybersecurity for Next-Gen Vehicles - Milwaukee Journal Sentinel",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQT3JnR2dMN1JkWkQwM2FVUVc4a0JycTNlZ3lrREF1dC1JMjdPakV6Y2RfaEhMLWozTDZ6cGxlZ01iRHZIR2FwWnlPQkh5c2dSNUUzNjRkY0duYW9JSXhlYlhnS1FTMG45WW9ZdE43Y2M3R1pyaTlIM1RIa2RIeHRkU1lVWVR5Sng4SEZlRzNUelp3cWRMNjVEaEZvZ3VJSzhOTHNBU1puSmVIU2FQb0xsVXZnQ0FRWllhR0h2R2RSVkU3cHdNSkpvYTU5cENMbDlRTE81MWk5ckFZN3BzN092YnRwMDB2YjdHdWhvSVgtT0l3UG52WHBRMnJEdHp2Rnp3M3c?oc=5",
+   "source": "Milwaukee Journal Sentinel",
+   "published": "2027-01-01",
+   "category": "Infotainment",
+   "heat": 3,
+   "summary": "VicOne and Ottawa Infotainment Announce Strategic Collaboration to Advance Embedded Cybersecurity for Next-Gen Vehicles Milwaukee Journal Sentinel",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "251907e43a2c",
+   "title": "Indian Automakers Urged to Upgrade Legacy Vehicle ECUs Before 2029 Rules - Trak.in",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdEIwd0VoUHE4NklWYWdoSHFiYVJPNFZsQWcxMkc0QU42WmtaXzdIdjFxSzd4RXEwSER2OUNPMHBDcmw4ZUNnS2VtWVQ3YWFUeVVGLXRTMkVRWjFzcG11NExlTGRUMjdBOGdERTRCN0pwVXBHV2hYcHhrMlBjLUdmcDhXdF9ldXdLZVJ2V0NrNDg2UQ?oc=5",
+   "source": "Trak.in",
+   "published": "2027-01-01",
+   "category": "Threat reports",
+   "heat": 3,
+   "summary": "Indian Automakers Urged to Upgrade Legacy Vehicle ECUs Before 2029 Rules Trak.in",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
   {
    "id": "17b5ad1d4c81",
    "title": "DefCode: Defensive Decoy Code Injections Against Autonomous Binary Exploitation Systems",
@@ -5681,6 +5765,13 @@
   "520238b56c34",
   "8d4116f5cc23",
   "3c19065a1d4b",
-  "d402b3c68be1"
+  "d402b3c68be1",
+  "7eb745acd846",
+  "90eb99858eda",
+  "a9de078b9b95",
+  "7ba9de7cd577",
+  "7f64134d44b3",
+  "4cb52c09af10",
+  "251907e43a2c"
  ]
 }
