@@ -1,7 +1,43 @@
 {
- "lastUpdated": "2027-01-01",
- "briefing": "7 new stories today. Top heat: “Privacy-Preserving Control of Vehicle Platoon Target State Using Encryption and Information Separation” (5/10, Cellular & radio). Busiest topic: AV perception & AI (3).",
+ "lastUpdated": "2027-01-02",
+ "briefing": "5 new stories today. Top heat: “Autonomous Vehicles Use Lidar Sensors to Navigate Large Car Manufacturing Plant - GPS World” (5/10, Cellular & radio). Busiest topic: Threat reports (2).",
  "stories": [
+  {
+   "id": "57ce7074bcc1",
+   "title": "Autonomous Vehicles Use Lidar Sensors to Navigate Large Car Manufacturing Plant - GPS World",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcS1rOVpCSXZVSDAxX3lmU2lkdHpWQ2hEX2xDUTlldDIzc3hoeGJodTY2VmhaQVBPeGdlWlFyMnBNc05sU3QtVmJGeml5bk5SQ3VuaGs3TTdxWEJvdEo4azA1c2Y5MFRUQU5TRmVDSS1OSDR5OS0xUThEeDRqOHl4Y203UC1tMGFOQkVMdWU0bUVjYlJOWEZMYjBHSTg0M2w1WHdnNEJHZEI?oc=5",
+   "source": "GPS World",
+   "published": "2027-01-02",
+   "category": "Cellular & radio",
+   "heat": 5,
+   "summary": "Autonomous Vehicles Use Lidar Sensors to Navigate Large Car Manufacturing Plant GPS World",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "9fe2446d4f51",
+   "title": "The biggest cybersecurity and cyberattack stories of 2026",
+   "url": "https://www.bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2026/",
+   "source": "BleepingComputer",
+   "published": "2027-01-02",
+   "category": "AV perception & AI",
+   "heat": 3,
+   "summary": "2026 marked a transformation in cybersecurity, with the emergence of autonomous AI-powered cyberattacks, widespread software supply-chain attacks, data breaches, and an unprecedented increase in discovered security vulnerabilities. This article covers 15 of what BleepingComputer believes are the most impactful cybersecurity stories. [...]",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "f1e35e64f0ec",
+   "title": "Opinion: Banning Chinese E.V.s won’t help U.S. automakers - The Salt Lake Tribune",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNY0ZDaUJLWWplOFZ1UFRvNGFBc3MzaHNZb1Q3eUNzMVVQY3ZncUxHdERTaUtHYUZiS2lKZFJyb1doRFZXU0ZfeERacTFqcUlBU25EaERGdkFOTnJJWUNUMkFOY0JoU0JRVkhXX09kZkJhZmFNRVJJVXZTN0ZRRm1TVkMxdHJtMDZ3RmVOMlVB?oc=5",
+   "source": "The Salt Lake Tribune",
+   "published": "2027-01-02",
+   "category": "Threat reports",
+   "heat": 3,
+   "summary": "Opinion: Banning Chinese E.V.s won’t help U.S. automakers The Salt Lake Tribune",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
   {
    "id": "7ba9de7cd577",
    "title": "Privacy-Preserving Control of Vehicle Platoon Target State Using Encryption and Information Separation",
@@ -83,6 +119,30 @@
    "category": "Threat reports",
    "heat": 3,
    "summary": "Indian Automakers Urged to Upgrade Legacy Vehicle ECUs Before 2029 Rules Trak.in",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "3d89979224bf",
+   "title": "VicOne and Ottawa Infotainment Announce Strategic Collaboration to Advance Embedded Cybersecurity for Next-Gen Vehicles - Savannah Morning News",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQSUYwRWFkaUUxSmZCSi1ULXRsSmpNd05ST3l1WU1JblA2WnZ6ZV84WUZYLTNGeFB5T2tDYU1yNFpqLXFuRTZITWtYT0Rlb05pMzQzdWVFTFF6VUJvZGltWl9KQXpjZUFPdUxTWXFOOWszSURBaEtIMjU4Ny1pMUVITmV2OHd3ak13VGRER1MxdTFtYTRsSVJLNmFiODU0X0lFcU5Wb1pQWGhXUmxFNWFwVllWenRhdTh3RFJVbjR6WXFCS0d3U3ppX1JuaWhBamdqQkJzSk9qdmp0Y0FJeUVuNzY0V3c0ZG1hNXUtdGY5THlSY3VpMXhjSzQ5S19yQzFJYWtIWkxB?oc=5",
+   "source": "Savannah Morning News",
+   "published": "2027-01-01",
+   "category": "Infotainment",
+   "heat": 3,
+   "summary": "VicOne and Ottawa Infotainment Announce Strategic Collaboration to Advance Embedded Cybersecurity for Next-Gen Vehicles Savannah Morning News",
+   "whyItMatters": "",
+   "researchAngle": ""
+  },
+  {
+   "id": "15d4e73e2df6",
+   "title": "BYD vs Ford — America’s Automotive Ban - Europe’s Industrial Exposure and China’s Strategic Response - https://debuglies.com",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWF9GMllLRm1fcEFqNENGSWlWSmxHOWEwU0lrbnJ5b3N3QjdvU1ZxUDRxeVZwOW40bzJsWDFfcTA2YllUQXFVMEVVeDBMd21tVVFWcjQxQUxyaFAxb3JySkZfVlRPV2dfeTFELWowMmpSWU9jZGN6cEhPWU1Zc0RQSU5HU21ZbE1rVkR5VnpDMVhTS1lqZk5zSWZjWUluajNCdy1teVdRUHZUOU9UV2JQVVFtWlVoR2EtSUJ6Z1N0VDllWXVKTHc?oc=5",
+   "source": "https://debuglies.com",
+   "published": "2027-01-01",
+   "category": "Threat reports",
+   "heat": 3,
+   "summary": "BYD vs Ford — America’s Automotive Ban - Europe’s Industrial Exposure and China’s Strategic Response https://debuglies.com",
    "whyItMatters": "",
    "researchAngle": ""
   },
@@ -5772,6 +5832,11 @@
   "7ba9de7cd577",
   "7f64134d44b3",
   "4cb52c09af10",
-  "251907e43a2c"
+  "251907e43a2c",
+  "9fe2446d4f51",
+  "3d89979224bf",
+  "f1e35e64f0ec",
+  "15d4e73e2df6",
+  "57ce7074bcc1"
  ]
 }
